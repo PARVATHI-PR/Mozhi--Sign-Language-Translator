@@ -1,0 +1,102 @@
+﻿class_name,label_id,all_folder_video_count,indexed_video_count,gloss_sequence,gloss_available
+He is going into the room,0,7,5,HE GO  INTO  ROOM,True
+No need to worry dont worry,1,1,1,NO NEED WORRY DONT WORRY,True
+This place is beautiful,2,7,5,THIS PLACE BEAUTIFUL,True
+are you free today,3,7,5,YOU FREE TODAY,True
+are you hiding something,4,7,5,YOU HIDE SOMETHING,True
+bring water for me,5,7,5,BRING WATER ME,True
+can i help you,6,8,6,I HELP YOU,True
+can you repeat that please,7,7,5,YOU REPEAT PLEASE,True
+comb your hair,8,7,5,COMB YOU HAIR,True
+congratulations,9,7,5,CONGRATULATIIONS,True
+could you please talk slower,10,7,5,YOU PLEASE TALK SLOWER,True
+do me a favour,11,7,5,DO ME FAVOUR,True
+do not abuse him,12,6,4,DONOT ABUSE HIM,True
+do not be stubborn,13,6,4,DONOT BE STUBBORN,True
+do not hurt me,14,7,5,DONOT HURT ME,True
+do not make me angry,15,7,5,DO NOT MAKE ME ANGRY,True
+do not take it to the heart,16,7,5,DO NOT TAKE IT HEART,True
+do not worry,17,7,5,DO NOT WORRY,True
+do you need something,18,7,5,DO YOU NEED SOMETHING,True
+go and sleep,19,8,6,GO SLEEP,True
+had your food,20,7,5,YOUR FOOD,True
+he came by train,21,7,5,HE CAME TRAIN,True
+he is on the way,22,6,4,HE ON WAY,True
+he she is my friend,23,7,5,HE SHE MY FRIEND,True
+he would be coming today,24,7,5,HE COMING TODAY,True
+help me,25,7,5,HELP ME,True
+hi how are you,26,7,5,HI HOW YOU,True
+how are things,27,6,4,HOW THINGS,True
+how can i help you,28,7,5,HOW I HELP YOU,True
+how can i trust you,29,7,5,HOW I TRUST YOU,True
+how dare you,30,7,5,HOW DARE YOU,True
+how old are you,31,7,5,HOW OLD YOU,True
+i am (age),32,6,5,I (AGE),True
+i am afraid of that,33,7,5,I AFRAID THAT,True
+i am crying,34,7,5,I CRY,True
+i am feeling bored,35,7,5,I FEELING BORED,True
+i am feeling cold,36,7,5,I FEELING COLD,True
+i am fine. thank you sir,37,7,5,I FINE. THANK YOU SIR,True
+i am hungry,38,7,5,I HUNGRY,True
+i am in dilemma what to do,39,7,5,I IN DILEMMA WHAT TO DO,True
+i am not really sure,40,7,5,I NOT REALLY SURE,True
+i am really grateful,41,7,5,I REALLY GRATEFUL,True
+i am sitting in the class,42,7,5,I SITTING IN THE CLASS,True
+i am so sorry to hear that,43,7,5,I AM SO SORRY TO HEAR THAT,True
+i am suffering from fever,44,7,5,I SUFFERING FROM FEVER,True
+i am tired,45,7,5,I TIRED,True
+i am very happy,46,6,4,I VERY HAPPY,True
+i can not help you there,47,7,5,I NOT HELP YOU THERE,True
+i do not agree,48,7,5,I DONOT AGREE,True
+i do not like it,49,7,5,I DO NOT LIKE IT,True
+i do not mean it,50,7,5,I DO NOT MEAN IT,True
+i dont agree,51,1,1,I DONT AGREE,True
+i enjoyed a lot,52,8,6,I ENJOYED A LOT,True
+i got hurt,53,7,5,I GOT HURT,True
+i like you i love you,54,8,6,I LIKE YOU I LOVE YOU,True
+i need water,55,7,5,I NEED WATER,True
+i promise,56,7,5,I PROMISE,True
+i really appreciate it,57,7,5,I REALLY APPRECIATE IT,True
+i somehow got to know about it,58,7,5,I SOMEHOW GOT KNOW ABOUT IT,True
+i was stopped by some one,59,7,5,I STOPPED BY SOMEONE,True
+it does not make any difference to me,60,7,5,IT DO NOT MAKE ANY DIFFERENCE TO ME,True
+it was nice chatting with you,61,7,5,IT NICE CHAT WITH YOU,True
+let him take time,62,7,5,LET HIM TAKE TIME,True
+my name is xxxxxxxx,63,7,5,MY NAME XXXXXXXX,True
+nice to meet you,64,7,5,NICE MEET YOU,True
+now onwards he will never hurt you,65,6,5,NOW ONWARDS HE NEVER HURT YOU,True
+pour some more water into the glass,66,7,5,POUR SOME MORE WATER INTO THE GLASS,True
+prepare the bed,67,7,5,PREPARE BED,True
+serve the food,68,9,7,SERVE FOOD,True
+shall we go outside,69,7,5,WE GO OUTSIDE,True
+speak softly,70,8,6,SPEAK SOFTLY,True
+take care of yourself,71,7,5,TAKE CARE OF YOURSELF,True
+tell me truth,72,6,4,TELL ME TRUTH,True
+thank you so much,73,7,5,THANK YOU SO MUCH,True
+that is so kind of you,74,7,5,THAT KIND YOU,True
+try to understand,75,7,5,TRY TO UNDERSTAND,True
+turn on light turn off light,76,7,5,TURN ON LIGHT TURN OFF LIGHT,True
+we are all with you,77,7,5,WE ALL WITH YOU,True
+wear the shirt,78,7,5,WEAR SHIRT,True
+what are you doing,79,7,5,WHAT YOU DO,True
+what did you tell him,80,7,5,WHAT YOU TELL HIM,True
+what do you do,81,6,4,WHAT YOU DO,True
+what do you think,82,7,5,WHAT DO YOU THINK,True
+what do you want to become,83,7,5,WHAT DO YOU WANT BECOME,True
+what happened,84,6,5,WHAT HAPPENED,True
+what have you planned for your career,85,3,1,WHAT HAVE YOU PLAN YOUR CAREER,True
+what is your phone number,86,7,5,WHAT YOUR PHONE NUMBER,True
+what you want,87,7,5,WHAT YOU WANT,True
+when will the train leave,88,7,5,WHEN TRAIN LEAVE,True
+where are you from,89,6,4,WHERE YOU FROM,True
+which collegeschool are you from,90,7,5,UNKNOWN,False
+who are you,91,7,5,WHO YOU,True
+why are you angry,92,7,5,WHY YOU ANGRY,True
+why are you crying,93,7,5,WHY YOU CRY,True
+why are you disappointed,94,7,5,WHY YOU DISAPPOINTED,True
+you are bad,95,8,6,YOU BAD,True
+you are good,96,7,5,YOU GOOD,True
+you are welcome,97,7,5,YOU WELCOME,True
+you can do it,98,7,5,YOU DO IT,True
+"you do anything, i do not care",99,6,4,"YOU DO ANYTHING, I DO NOT CARE",True
+"you need a medicine, take this one",100,7,5,"YOU NEED A MEDICINE, TAKE THIS ONE",True

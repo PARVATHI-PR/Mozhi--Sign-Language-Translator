@@ -1,0 +1,17 @@
+# Source and terms log
+
+Research date: 2026-12-12. “Public” describes access; it does not automatically mean processing or training permission.
+
+| Dataset | Primary source / version | License / terms found | Training status | Attribution / citation | Unresolved |
+|---|---|---|---|---|---|
+| ISL-CSLTR | [Mendeley Data V1](https://data.mendeley.com/datasets/kcmpdxky7p/1), DOI 10.17632/kcmpdxky7p.1; contributors Elakkiya R and B. Natarajan | Mendeley page explicitly shows CC BY 4.0. This permits reuse subject to attribution and license conditions; other privacy/personality/third-party rights and Kaggle mirror identity still need review. | SELECTED WITH LIMITATIONS for the 492 clips in official workbook index, with attribution. Do not redistribute raw archive as a new mirror without reviewing license/rights and attribution. | Cite dataset DOI and authors; preserve license attribution. | Confirm local Kaggle copy is exact Mendeley V1 and whether any additional signer consent/usage notices accompany files. Ask authors if needed. |
+| ISH-NEWS | [Scientific Reports paper](https://www.nature.com/articles/s41598-026-60893-0); linked annotation/split/timestamp scripts; source broadcasts by India Signing Hands Pvt Ltd | Paper says raw videos are copyright of source and are not redistributed; authors describe academic research/fair-use rationale. That is not an explicit license from rights holder to Mozhi for downloading, processing, or model training. Annotation package terms were not separately verified. | HOLD for source-video training until rights-holder permission is confirmed. Do not download or process raw video on assumption of public availability. | Cite paper if discussing/reusing allowed derived annotations. | Written clarity needed for source-video access, local storage, landmark extraction, model training, derivative features, and commercial/demo use. Corresponding author listed in paper: Rina Damdoo, damdoor@rknec.edu; source rights holder: India Signing Hands Private Limited. |
+| INCLUDE | [AI4Bharat INCLUDE repository](https://github.com/AI4Bharat/INCLUDE); [Hugging Face dataset card](https://huggingface.co/datasets/ai4bharat/INCLUDE); [Zenodo record](https://zenodo.org/records/4010759) | Dataset card says CC BY 4.0 for dataset metadata and points to separate Zenodo media. Review the Zenodo record's license/files and any person/privacy conditions before downloading/training; metadata card is not a substitute for inspecting media record terms. | Not selected; could be considered for isolated sign study after media terms are confirmed. | Cite Sridhar et al. ACM MM 2020 DOI 10.1145/3394171.3413528. | Verify exact current media release counts, signer metadata, split design, and media license. |
+
+## Access/permission distinctions
+
+- ISL-CSLTR is downloadable and its Mendeley record declares CC BY 4.0. The mirror currently cached locally is usable for the selected pilot with attribution, subject to verifying it is the same version and reviewing any other rights notices.
+- ISH-NEWS annotations/splits/timestamps are publicly linked in the article, but the underlying raw broadcasts remain copyrighted by their source. The article does not grant the project a license to the broadcast video.
+- INCLUDE metadata can be accessed online; media must be downloaded from Zenodo. Check the specific media record, not only code-repository license or metadata-card license.
+
+No contacts were sent. No new downloads were made.

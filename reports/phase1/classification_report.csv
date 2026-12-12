@@ -1,0 +1,102 @@
+﻿class_name,support,correct,incorrect,top1_accuracy,precision,recall,f1
+He is going into the room,1,1,0,1.0,1.0,1.0,1.0
+No need to worry dont worry,1,0,1,0.0,0,0.0,0
+This place is beautiful,1,0,1,0.0,0,0.0,0
+are you free today,1,0,1,0.0,0,0.0,0
+are you hiding something,1,0,1,0.0,0,0.0,0
+bring water for me,1,0,1,0.0,0,0.0,0
+can i help you,1,0,1,0.0,0,0.0,0
+can you repeat that please,1,1,0,1.0,1.0,1.0,1.0
+comb your hair,1,1,0,1.0,1.0,1.0,1.0
+congratulations,1,0,1,0.0,0.0,0.0,0
+could you please talk slower,1,1,0,1.0,1.0,1.0,1.0
+do me a favour,1,0,1,0.0,0,0.0,0
+do not abuse him,1,0,1,0.0,0.0,0.0,0
+do not be stubborn,1,0,1,0.0,0,0.0,0
+do not hurt me,1,0,1,0.0,0,0.0,0
+do not make me angry,1,0,1,0.0,0,0.0,0
+do not take it to the heart,1,1,0,1.0,0.5,1.0,0.6666666666666666
+do not worry,1,0,1,0.0,0,0.0,0
+do you need something,1,0,1,0.0,0,0.0,0
+go and sleep,1,0,1,0.0,0,0.0,0
+had your food,1,0,1,0.0,0,0.0,0
+he came by train,1,0,1,0.0,0,0.0,0
+he is on the way,1,1,0,1.0,1.0,1.0,1.0
+he she is my friend,1,1,0,1.0,1.0,1.0,1.0
+he would be coming today,1,0,1,0.0,0,0.0,0
+help me,1,1,0,1.0,0.5,1.0,0.6666666666666666
+hi how are you,1,1,0,1.0,0.5,1.0,0.6666666666666666
+how are things,1,0,1,0.0,0,0.0,0
+how can i help you,1,1,0,1.0,1.0,1.0,1.0
+how can i trust you,1,0,1,0.0,0,0.0,0
+how dare you,0,0,0,,,,
+how old are you,0,0,0,,,,
+i am (age),0,0,0,,,,
+i am afraid of that,0,0,0,,,,
+i am crying,0,0,0,,,,
+i am feeling bored,0,0,0,,,,
+i am feeling cold,0,0,0,,,,
+i am fine. thank you sir,0,0,0,,,,
+i am hungry,0,0,0,,,,
+i am in dilemma what to do,0,0,0,,,,
+i am not really sure,0,0,0,,,,
+i am really grateful,0,0,0,,,,
+i am sitting in the class,0,0,0,,,,
+i am so sorry to hear that,0,0,0,,,,
+i am suffering from fever,0,0,0,,,,
+i am tired,0,0,0,,,,
+i am very happy,0,0,0,,,,
+i can not help you there,0,0,0,,,,
+i do not agree,0,0,0,,,,
+i do not like it,0,0,0,,,,
+i do not mean it,0,0,0,,,,
+i dont agree,0,0,0,,,,
+i enjoyed a lot,0,0,0,,,,
+i got hurt,0,0,0,,,,
+i like you i love you,0,0,0,,,,
+i need water,0,0,0,,,,
+i promise,0,0,0,,,,
+i really appreciate it,0,0,0,,,,
+i somehow got to know about it,0,0,0,,,,
+i was stopped by some one,0,0,0,,,,
+it does not make any difference to me,0,0,0,,,,
+it was nice chatting with you,0,0,0,,,,
+let him take time,0,0,0,,,,
+my name is xxxxxxxx,0,0,0,,,,
+nice to meet you,0,0,0,,,,
+now onwards he will never hurt you,0,0,0,,,,
+pour some more water into the glass,0,0,0,,,,
+prepare the bed,0,0,0,,,,
+serve the food,0,0,0,,,,
+shall we go outside,0,0,0,,,,
+speak softly,0,0,0,,,,
+take care of yourself,0,0,0,,,,
+tell me truth,0,0,0,,,,
+thank you so much,0,0,0,,,,
+that is so kind of you,0,0,0,,,,
+try to understand,0,0,0,,,,
+turn on light turn off light,0,0,0,,,,
+we are all with you,0,0,0,,,,
+wear the shirt,0,0,0,,,,
+what are you doing,0,0,0,,,,
+what did you tell him,0,0,0,,,,
+what do you do,0,0,0,,,,
+what do you think,0,0,0,,,,
+what do you want to become,0,0,0,,,,
+what happened,0,0,0,,,,
+what have you planned for your career,0,0,0,,,,
+what is your phone number,0,0,0,,,,
+what you want,0,0,0,,,,
+when will the train leave,0,0,0,,,,
+where are you from,0,0,0,,,,
+which collegeschool are you from,0,0,0,,,,
+who are you,0,0,0,,,,
+why are you angry,0,0,0,,,,
+why are you crying,0,0,0,,,,
+why are you disappointed,0,0,0,,,,
+you are bad,0,0,0,,,,
+you are good,0,0,0,,,,
+you are welcome,0,0,0,,,,
+you can do it,0,0,0,,,,
+"you do anything, i do not care",0,0,0,,,,
+"you need a medicine, take this one",0,0,0,,,,
