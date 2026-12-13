@@ -1,6 +1,10 @@
-# ISL-CSLRT live phrase-to-text prototype
+# Mozhi — ISL phrase-recognition prototype
 
-This trains a lightweight webcam model from the sentence-level video folders in the Kaggle ISL-CSLRT dataset. Each dataset clip is labelled with its parent folder's complete English phrase. The model therefore predicts one of the recorded phrases from a sliding webcam window; it does **not** recognize arbitrary signs or compose unseen sentences word by word.
+This project trains a lightweight webcam model from sentence-level videos in the Kaggle ISL-CSLRT dataset. Each dataset clip is labelled with a complete English phrase, so the model predicts one of the recorded phrases from a sliding webcam window; it does **not** recognize arbitrary signs or compose unseen sentences word by word.
+
+Mozhi is currently a **Python desktop prototype**, not a web application. The webcam interface uses Tk controls and an OpenCV preview; model inference and MediaPipe run locally in Python. No browser frontend or backend API is integrated yet. The Lovable UI integration plan is documented in `reports/ui_integration_plan.md`. Its GitHub source requires authentication in this session, so the reference components and assets have not yet been inspected or copied.
+
+The requested Home, Learn ISL, Practice, and About pages are not implemented. No verified sign demonstration media is included, so learning and practice examples must not be presented as authentic ISL instruction until reviewed resources are supplied.
 
 ## Windows setup
 
@@ -17,7 +21,7 @@ python -m venv .venv
 ## Train
 
 ```powershell
-\.venv\Scripts\python.exe train_model.py --dataset 'C:\Users\PARVATHI PR\.cache\kagglehub\datasets\drblack00\isl-csltr-indian-sign-language-dataset\versions\1' --epochs 35
+\.venv\Scripts\python.exe train_model.py --dataset "<dataset-version-directory>" --epochs 35
 ```
 
 Training on the provided dataset has completed. It extracted 687 videos across 101 sentence labels and saved `artifacts\isl_gru.pt` and `artifacts\labels.json`; best held-out clip accuracy was 9.4%. This is a weak baseline, not reliable translation. The validation clips share signers with training clips, so the score does not establish generalization to new signers. To train again, this CPU extraction/training takes a while. For a quick pipeline check, use `--limit-per-class 2`; that is only a smoke-sized model and should not be presented as accurate.
