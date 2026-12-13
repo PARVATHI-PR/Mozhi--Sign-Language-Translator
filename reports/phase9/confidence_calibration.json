@@ -1,0 +1,8 @@
+{
+  "status": "NOT_CALIBRATED",
+  "confidence_threshold": null,
+  "checkpoint_sha256": null,
+  "development_signer_disjoint": false,
+  "oov_examples_evaluated": false,
+  "reason": "No valid signer-disjoint development set or consented out-of-vocabulary examples are available."
+}

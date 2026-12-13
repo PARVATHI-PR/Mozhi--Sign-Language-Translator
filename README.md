@@ -28,7 +28,17 @@ Training on the provided dataset has completed. It extracted 687 videos across 1
 .\.venv\Scripts\python.exe live_translate.py
 ```
 
-Press **Q** to quit and **C** to clear the accumulated output. Webcam permissions must be enabled in Windows. A phrase is appended after several recent windows agree; repeated copies of the same phrase are suppressed. The on-screen prediction is a tentative whole-phrase guess.
+The demo opens a small control panel and a separate live camera preview. Use **Start recognition**, **Stop recognition**, **Clear / Reset**, and **Exit** in the control panel; press **Q** in the preview to exit as well. Webcam permissions must be enabled in Windows.
+
+Until confidence has been calibrated on a signer-disjoint development set, predictions are shown as uncalibrated candidates and English output is withheld. The application preserves the 48-frame, 258-feature model contract and does not claim that its live rolling window is equivalent to offline whole-clip resampling. Unsupported signing cannot currently be reliably distinguished from one of the known phrase classes.
+
+Optional CSV logging requires explicit consent and stores prediction/timing data only, never video:
+
+```powershell
+.\.venv\Scripts\python.exe live_translate.py --log-csv reports\phase9\session.csv --consent-to-log
+```
+
+The application writes a latency summary to `reports/phase9/last_run_latency.json` on exit. Treat it as a measured run artifact; no latency claim is made until you run it on the target computer with a working camera.
 
 ## Limits
 
