@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "task": "closed_vocabulary_phrase_label_lookup",
+  "source_labels": "artifacts/labels.json",
+  "semantic_validation": "not validated by a fluent ISL signer or qualified translator",
+  "translation_status": "experimental_phrase_lookup_only",
+  "entries": [
+    {
+      "class_id": 0,
+      "recognized_label": "He is going into the room",
+      "english_text": "He is going into the room",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 1,
+      "recognized_label": "No need to worry dont worry",
+      "english_text": "No need to worry dont worry",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 2,
+      "recognized_label": "This place is beautiful",
+      "english_text": "This place is beautiful",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 3,
+      "recognized_label": "are you free today",
+      "english_text": "are you free today",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 4,
+      "recognized_label": "are you hiding something",
+      "english_text": "are you hiding something",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 5,
+      "recognized_label": "bring water for me",
+      "english_text": "bring water for me",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 6,
+      "recognized_label": "can i help you",
+      "english_text": "can i help you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 7,
+      "recognized_label": "can you repeat that please",
+      "english_text": "can you repeat that please",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 8,
+      "recognized_label": "comb your hair",
+      "english_text": "comb your hair",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 9,
+      "recognized_label": "congratulations",
+      "english_text": "congratulations",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 10,
+      "recognized_label": "could you please talk slower",
+      "english_text": "could you please talk slower",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 11,
+      "recognized_label": "do me a favour",
+      "english_text": "do me a favour",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 12,
+      "recognized_label": "do not abuse him",
+      "english_text": "do not abuse him",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 13,
+      "recognized_label": "do not be stubborn",
+      "english_text": "do not be stubborn",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 14,
+      "recognized_label": "do not hurt me",
+      "english_text": "do not hurt me",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 15,
+      "recognized_label": "do not make me angry",
+      "english_text": "do not make me angry",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 16,
+      "recognized_label": "do not take it to the heart",
+      "english_text": "do not take it to the heart",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 17,
+      "recognized_label": "do not worry",
+      "english_text": "do not worry",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 18,
+      "recognized_label": "do you need something",
+      "english_text": "do you need something",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 19,
+      "recognized_label": "go and sleep",
+      "english_text": "go and sleep",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 20,
+      "recognized_label": "had your food",
+      "english_text": "had your food",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 21,
+      "recognized_label": "he came by train",
+      "english_text": "he came by train",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 22,
+      "recognized_label": "he is on the way",
+      "english_text": "he is on the way",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 23,
+      "recognized_label": "he she is my friend",
+      "english_text": "he she is my friend",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 24,
+      "recognized_label": "he would be coming today",
+      "english_text": "he would be coming today",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 25,
+      "recognized_label": "help me",
+      "english_text": "help me",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 26,
+      "recognized_label": "hi how are you",
+      "english_text": "hi how are you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 27,
+      "recognized_label": "how are things",
+      "english_text": "how are things",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 28,
+      "recognized_label": "how can i help you",
+      "english_text": "how can i help you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 29,
+      "recognized_label": "how can i trust you",
+      "english_text": "how can i trust you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 30,
+      "recognized_label": "how dare you",
+      "english_text": "how dare you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 31,
+      "recognized_label": "how old are you",
+      "english_text": "how old are you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 32,
+      "recognized_label": "i am (age)",
+      "english_text": "i am (age)",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 33,
+      "recognized_label": "i am afraid of that",
+      "english_text": "i am afraid of that",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 34,
+      "recognized_label": "i am crying",
+      "english_text": "i am crying",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 35,
+      "recognized_label": "i am feeling bored",
+      "english_text": "i am feeling bored",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 36,
+      "recognized_label": "i am feeling cold",
+      "english_text": "i am feeling cold",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 37,
+      "recognized_label": "i am fine. thank you sir",
+      "english_text": "i am fine. thank you sir",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 38,
+      "recognized_label": "i am hungry",
+      "english_text": "i am hungry",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 39,
+      "recognized_label": "i am in dilemma what to do",
+      "english_text": "i am in dilemma what to do",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 40,
+      "recognized_label": "i am not really sure",
+      "english_text": "i am not really sure",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 41,
+      "recognized_label": "i am really grateful",
+      "english_text": "i am really grateful",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 42,
+      "recognized_label": "i am sitting in the class",
+      "english_text": "i am sitting in the class",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 43,
+      "recognized_label": "i am so sorry to hear that",
+      "english_text": "i am so sorry to hear that",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 44,
+      "recognized_label": "i am suffering from fever",
+      "english_text": "i am suffering from fever",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 45,
+      "recognized_label": "i am tired",
+      "english_text": "i am tired",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 46,
+      "recognized_label": "i am very happy",
+      "english_text": "i am very happy",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 47,
+      "recognized_label": "i can not help you there",
+      "english_text": "i can not help you there",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 48,
+      "recognized_label": "i do not agree",
+      "english_text": "i do not agree",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 49,
+      "recognized_label": "i do not like it",
+      "english_text": "i do not like it",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 50,
+      "recognized_label": "i do not mean it",
+      "english_text": "i do not mean it",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 51,
+      "recognized_label": "i dont agree",
+      "english_text": "i dont agree",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 52,
+      "recognized_label": "i enjoyed a lot",
+      "english_text": "i enjoyed a lot",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 53,
+      "recognized_label": "i got hurt",
+      "english_text": "i got hurt",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 54,
+      "recognized_label": "i like you i love you",
+      "english_text": "i like you i love you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 55,
+      "recognized_label": "i need water",
+      "english_text": "i need water",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 56,
+      "recognized_label": "i promise",
+      "english_text": "i promise",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 57,
+      "recognized_label": "i really appreciate it",
+      "english_text": "i really appreciate it",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 58,
+      "recognized_label": "i somehow got to know about it",
+      "english_text": "i somehow got to know about it",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 59,
+      "recognized_label": "i was stopped by some one",
+      "english_text": "i was stopped by some one",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 60,
+      "recognized_label": "it does not make any difference to me",
+      "english_text": "it does not make any difference to me",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 61,
+      "recognized_label": "it was nice chatting with you",
+      "english_text": "it was nice chatting with you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 62,
+      "recognized_label": "let him take time",
+      "english_text": "let him take time",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 63,
+      "recognized_label": "my name is xxxxxxxx",
+      "english_text": "my name is xxxxxxxx",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 64,
+      "recognized_label": "nice to meet you",
+      "english_text": "nice to meet you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 65,
+      "recognized_label": "now onwards he will never hurt you",
+      "english_text": "now onwards he will never hurt you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 66,
+      "recognized_label": "pour some more water into the glass",
+      "english_text": "pour some more water into the glass",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 67,
+      "recognized_label": "prepare the bed",
+      "english_text": "prepare the bed",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 68,
+      "recognized_label": "serve the food",
+      "english_text": "serve the food",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 69,
+      "recognized_label": "shall we go outside",
+      "english_text": "shall we go outside",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 70,
+      "recognized_label": "speak softly",
+      "english_text": "speak softly",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 71,
+      "recognized_label": "take care of yourself",
+      "english_text": "take care of yourself",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 72,
+      "recognized_label": "tell me truth",
+      "english_text": "tell me truth",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 73,
+      "recognized_label": "thank you so much",
+      "english_text": "thank you so much",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 74,
+      "recognized_label": "that is so kind of you",
+      "english_text": "that is so kind of you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 75,
+      "recognized_label": "try to understand",
+      "english_text": "try to understand",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 76,
+      "recognized_label": "turn on light turn off light",
+      "english_text": "turn on light turn off light",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 77,
+      "recognized_label": "we are all with you",
+      "english_text": "we are all with you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 78,
+      "recognized_label": "wear the shirt",
+      "english_text": "wear the shirt",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 79,
+      "recognized_label": "what are you doing",
+      "english_text": "what are you doing",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 80,
+      "recognized_label": "what did you tell him",
+      "english_text": "what did you tell him",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 81,
+      "recognized_label": "what do you do",
+      "english_text": "what do you do",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 82,
+      "recognized_label": "what do you think",
+      "english_text": "what do you think",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 83,
+      "recognized_label": "what do you want to become",
+      "english_text": "what do you want to become",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 84,
+      "recognized_label": "what happened",
+      "english_text": "what happened",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 85,
+      "recognized_label": "what have you planned for your career",
+      "english_text": "what have you planned for your career",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 86,
+      "recognized_label": "what is your phone number",
+      "english_text": "what is your phone number",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 87,
+      "recognized_label": "what you want",
+      "english_text": "what you want",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 88,
+      "recognized_label": "when will the train leave",
+      "english_text": "when will the train leave",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 89,
+      "recognized_label": "where are you from",
+      "english_text": "where are you from",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 90,
+      "recognized_label": "which collegeschool are you from",
+      "english_text": "which collegeschool are you from",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 91,
+      "recognized_label": "who are you",
+      "english_text": "who are you",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 92,
+      "recognized_label": "why are you angry",
+      "english_text": "why are you angry",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 93,
+      "recognized_label": "why are you crying",
+      "english_text": "why are you crying",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 94,
+      "recognized_label": "why are you disappointed",
+      "english_text": "why are you disappointed",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 95,
+      "recognized_label": "you are bad",
+      "english_text": "you are bad",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 96,
+      "recognized_label": "you are good",
+      "english_text": "you are good",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 97,
+      "recognized_label": "you are welcome",
+      "english_text": "you are welcome",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 98,
+      "recognized_label": "you can do it",
+      "english_text": "you can do it",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 99,
+      "recognized_label": "you do anything, i do not care",
+      "english_text": "you do anything, i do not care",
+      "mapping_basis": "verbatim model phrase label"
+    },
+    {
+      "class_id": 100,
+      "recognized_label": "you need a medicine, take this one",
+      "english_text": "you need a medicine, take this one",
+      "mapping_basis": "verbatim model phrase label"
+    }
+  ]
+}
