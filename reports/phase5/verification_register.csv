@@ -1,0 +1,8 @@
+Test ID,Test description,Command/script,Expected result,Actual result,Status,Evidence,Error details
+P5-V01,Phase 3 locked split gate,pretraining_gate.py,Locked nonempty train dev test,NOT LOCKED; train/dev/test each have 0 rows,BLOCKED,reports/phase3/LOCKED_TEST_SET.md,No signer/source IDs or frozen test
+P5-V02,Phase 4 feature readiness gate,pretraining_gate.py,Stable left/right feature semantics,Hand slots use detector order; handedness ignored,BLOCKED,reports/phase4/feature_layout_spec.md,Changing features risks existing checkpoint compatibility
+P5-V03,Temporal parity gate,pretraining_gate.py,Offline/live temporal input equivalence,Offline whole-clip interpolation differs from live rolling window,BLOCKED,reports/phase4/temporal_processing_audit.md,No fair model comparison input contract
+P5-V04,Pretraining decision,pretraining_gate.py,Stop if critical prerequisites fail,Script prints STOP DO NOT TRAIN and exits 2,PASS,reports/phase5/pretraining_audit.md,Gate correctly prevented training
+P5-V05,Majority baseline,Not run,Train-only class prediction and metrics,No training split so no metrics,BLOCKED,reports/phase5/majority_baseline.md,Would require fabricated partition
+P5-V06,Statistics baseline,Not run,Valid feature and split-based metrics,Only 3 diagnostic feature arrays and no split,BLOCKED,reports/phase5/statistics_baseline.md,Insufficient and not signer-disjoint
+P5-V07,Neural/CTC/test evaluation,Not run,Train/dev/test evaluation on locked split,No model trained or test score produced,BLOCKED,reports/phase5/phase5_final_report.md,Explicit pretraining stop condition
