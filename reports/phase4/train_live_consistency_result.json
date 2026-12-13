@@ -1,0 +1,10 @@
+{
+  "frame_count": 10,
+  "shape": [
+    10,
+    258
+  ],
+  "all_finite": true,
+  "exact_match": true,
+  "max_abs_difference": 0.0
+}

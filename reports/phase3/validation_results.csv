@@ -1,0 +1,14 @@
+﻿check,result,details
+split_manifests_populated,FAIL,rows=0
+duplicate_clip_ids,PASS,duplicate_count=0
+phase2_manifest_files_exist,PASS,missing_count=0
+signer_metadata_known,FAIL,unknown_signer_rows=487
+session_id_known,FAIL,known_rows=0/487
+source_video_id_known,FAIL,known_rows=0/487
+exact_duplicate_scan,PASS,hashed_files=487; exact_duplicate_groups=5
+near_duplicate_screen,PASS,screened=487; candidate_pairs=5; dhash threshold <=2 bits/frame
+class_coverage,FAIL,all selected classes have zero train/dev/test examples because no signer split can be established
+split_leakage,FAIL,no splits assigned; cannot establish signer/session/source/derivative disjointness
+reference_provenance,FAIL,no test examples; fluent signer reference validation unavailable
+test_lock,FAIL,split is not eligible to lock
+OVERALL,FAIL,split validation requires known signer/session/source IDs and nonempty partitions

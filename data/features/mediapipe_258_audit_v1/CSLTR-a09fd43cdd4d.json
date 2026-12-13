@@ -1,0 +1,24 @@
+{
+  "clip_id": "CSLTR-a09fd43cdd4d",
+  "source_sha256": "2a0bce73045f10d881e796d570a68f742ea0334c2308f5fa9162d67d72143d56",
+  "feature_version": "mediapipe_258_audit_v1",
+  "shape": [
+    48,
+    258
+  ],
+  "dtype": "float32",
+  "sample_fps": 12,
+  "sequence_length": 48,
+  "input_resize": [
+    640,
+    360
+  ],
+  "feature_channels": 258,
+  "repeat_exact": true,
+  "all_finite": true,
+  "sampled_frames": 65,
+  "left_hand_detections": 34,
+  "right_hand_detections": 31,
+  "unknown_handedness_detections": 0,
+  "pose_frames_detected": 65
+}

@@ -1,0 +1,4 @@
+clip_id,label,sampled_frames,left_hand_detection_rate,right_hand_detection_rate,pose_detection_rate,overall_hand_detection_rate,signer_id,limitations
+CSLTR-a09fd43cdd4d,He is going into the room,65,0.5231,0.4769,1.0,1.0,UNKNOWN,"Three-clip diagnostic sample; category detections are counts, not feature-slot ordering"
+CSLTR-7c2e9d2c7654,No need to worry dont worry,49,0.2449,0.5102,1.0,0.7551,UNKNOWN,"Three-clip diagnostic sample; category detections are counts, not feature-slot ordering"
+CSLTR-721d158b5a0d,This place is beautiful,53,0.4151,0.2830,1.0,0.6981,UNKNOWN,"Three-clip diagnostic sample; category detections are counts, not feature-slot ordering"
