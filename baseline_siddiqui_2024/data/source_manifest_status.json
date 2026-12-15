@@ -1,0 +1,19 @@
+{
+  "samples": 680,
+  "labels": 100,
+  "source_partitions": {
+    "train": 485,
+    "dev": 97,
+    "test": 98
+  },
+  "feature_shape": "[48,258]",
+  "signer_id": "unavailable; omitted",
+  "status": "UNVERIFIED SOURCE MANIFEST; not a locked or fair test split",
+  "provenance": "Derived from kd_mslrt_experiment/_run_data manifests and features; removed source channels 258:276, which are appended zero padding.",
+  "limitations": [
+    "inherited source partitions are clip-random",
+    "signer/session/source identity is unknown",
+    "candidate gloss/label references have not been independently validated",
+    "source_partition is provenance only and must not be treated as an approved split"
+  ]
+}

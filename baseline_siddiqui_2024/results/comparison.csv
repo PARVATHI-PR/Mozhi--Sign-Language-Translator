@@ -1,0 +1,7 @@
+Parameter,Siddiqui reproduced baseline,Our proposed model
+accuracy,0.01020408163265306,0.01020408163265306
+precision_macro,,
+recall_macro,,
+f1_macro,,
+training_seconds,75.69239480001852,2763.7410065000877
+inference_ms_per_sample_mean,3.872165310301115,20.49534082678812

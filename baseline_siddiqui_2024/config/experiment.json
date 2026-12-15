@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "paper_split_train_fraction": 0.7,
+  "sequence_length": 30,
+  "hand_features": 126,
+  "hidden_sizes": [64, 128, 64],
+  "dense_sizes": [64, 32],
+  "epochs": 150,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "validation_fraction_of_train": 0.15,
+  "notes": "Only 30 frames, MediaPipe, LSTM, 70/30 split, and Phase 1 layer widths are paper-derived. Remaining values are implementation choices, not paper claims."
+}

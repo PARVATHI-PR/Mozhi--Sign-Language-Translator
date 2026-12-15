@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "train_fraction": 0.7,
+  "train": 476,
+  "test": 204,
+  "classes": 100,
+  "classes_with_test_support": 98,
+  "classes_without_test_support": [
+    "No need to worry dont worry",
+    "i dont agree"
+  ],
+  "singleton_classes_kept_train_only": [
+    "No need to worry dont worry",
+    "i dont agree"
+  ],
+  "split_status": "clip-stratified; signer status unknown"
+}

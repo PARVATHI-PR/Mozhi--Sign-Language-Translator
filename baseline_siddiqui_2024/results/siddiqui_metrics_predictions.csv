@@ -1,0 +1,205 @@
+id,label_true,label_pred
+isl-cslrt-0001,He is going into the room,do you need something
+isl-cslrt-0002,He is going into the room,do you need something
+isl-cslrt-0003,He is going into the room,do you need something
+isl-cslrt-0006,This place is beautiful,do you need something
+isl-cslrt-0008,This place is beautiful,do you need something
+isl-cslrt-0012,are you free today,do you need something
+isl-cslrt-0016,are you hiding something,do you need something
+isl-cslrt-0021,bring water for me,do you need something
+isl-cslrt-0022,bring water for me,do you need something
+isl-cslrt-0027,can i help you,do you need something
+isl-cslrt-0028,can i help you,do you need something
+isl-cslrt-0033,can you repeat that please,do you need something
+isl-cslrt-0034,can you repeat that please,do you need something
+isl-cslrt-0040,comb your hair,do you need something
+isl-cslrt-0042,congratulations,do you need something
+isl-cslrt-0048,could you please talk slower,do you need something
+isl-cslrt-0050,could you please talk slower,do you need something
+isl-cslrt-0052,do me a favour,do you need something
+isl-cslrt-0054,do me a favour,do you need something
+isl-cslrt-0060,do not abuse him,do you need something
+isl-cslrt-0062,do not be stubborn,do you need something
+isl-cslrt-0064,do not be stubborn,do you need something
+isl-cslrt-0067,do not hurt me,do you need something
+isl-cslrt-0070,do not make me angry,do you need something
+isl-cslrt-0072,do not make me angry,do you need something
+isl-cslrt-0078,do not take it to the heart,do you need something
+isl-cslrt-0079,do not take it to the heart,do you need something
+isl-cslrt-0080,do not worry,do you need something
+isl-cslrt-0081,do not worry,do you need something
+isl-cslrt-0085,do you need something,do you need something
+isl-cslrt-0086,do you need something,do you need something
+isl-cslrt-0092,go and sleep,do you need something
+isl-cslrt-0094,go and sleep,do you need something
+isl-cslrt-0095,go and sleep,do you need something
+isl-cslrt-0100,had your food,do you need something
+isl-cslrt-0101,he came by train,do you need something
+isl-cslrt-0103,he came by train,do you need something
+isl-cslrt-0106,he is on the way,do you need something
+isl-cslrt-0110,he she is my friend,do you need something
+isl-cslrt-0114,he she is my friend,do you need something
+isl-cslrt-0116,he would be coming today,do you need something
+isl-cslrt-0118,he would be coming today,do you need something
+isl-cslrt-0120,help me,do you need something
+isl-cslrt-0129,hi how are you,do you need something
+isl-cslrt-0132,how are things,do you need something
+isl-cslrt-0136,how can i help you,do you need something
+isl-cslrt-0140,how can i trust you,do you need something
+isl-cslrt-0143,how can i trust you,do you need something
+isl-cslrt-0145,how dare you,do you need something
+isl-cslrt-0146,how dare you,do you need something
+isl-cslrt-0151,how old are you,do you need something
+isl-cslrt-0154,i am (age),do you need something
+isl-cslrt-0156,i am (age),do you need something
+isl-cslrt-0158,i am afraid of that,do you need something
+isl-cslrt-0163,i am crying,do you need something
+isl-cslrt-0167,i am crying,do you need something
+isl-cslrt-0170,i am feeling bored,do you need something
+isl-cslrt-0171,i am feeling bored,do you need something
+isl-cslrt-0173,i am feeling cold,do you need something
+isl-cslrt-0181,i am fine. thank you sir,do you need something
+isl-cslrt-0184,i am hungry,do you need something
+isl-cslrt-0190,i am in dilemma what to do,do you need something
+isl-cslrt-0194,i am not really sure,do you need something
+isl-cslrt-0196,i am not really sure,do you need something
+isl-cslrt-0202,i am really grateful,do you need something
+isl-cslrt-0207,i am sitting in the class,do you need something
+isl-cslrt-0210,i am so sorry to hear that,do you need something
+isl-cslrt-0211,i am so sorry to hear that,do you need something
+isl-cslrt-0213,i am suffering from fever,do you need something
+isl-cslrt-0219,i am tired,do you need something
+isl-cslrt-0221,i am tired,do you need something
+isl-cslrt-0224,i am very happy,do you need something
+isl-cslrt-0225,i am very happy,do you need something
+isl-cslrt-0230,i can not help you there,do you need something
+isl-cslrt-0234,i do not agree,do you need something
+isl-cslrt-0235,i do not agree,do you need something
+isl-cslrt-0237,i do not like it,do you need something
+isl-cslrt-0242,i do not mean it,do you need something
+isl-cslrt-0245,i do not mean it,do you need something
+isl-cslrt-0251,i enjoyed a lot,do you need something
+isl-cslrt-0252,i enjoyed a lot,do you need something
+isl-cslrt-0254,i got hurt,do you need something
+isl-cslrt-0258,i got hurt,do you need something
+isl-cslrt-0260,i like you i love you,do you need something
+isl-cslrt-0261,i like you i love you,do you need something
+isl-cslrt-0264,i like you i love you,do you need something
+isl-cslrt-0265,i need water,do you need something
+isl-cslrt-0268,i need water,do you need something
+isl-cslrt-0270,i promise,do you need something
+isl-cslrt-0278,i really appreciate it,do you need something
+isl-cslrt-0279,i really appreciate it,do you need something
+isl-cslrt-0284,i somehow got to know about it,do you need something
+isl-cslrt-0287,i was stopped by some one,do you need something
+isl-cslrt-0288,i was stopped by some one,do you need something
+isl-cslrt-0293,it does not make any difference to me,do you need something
+isl-cslrt-0296,it was nice chatting with you,do you need something
+isl-cslrt-0298,it was nice chatting with you,do you need something
+isl-cslrt-0301,let him take time,do you need something
+isl-cslrt-0309,my name is xxxxxxxx,do you need something
+isl-cslrt-0310,nice to meet you,do you need something
+isl-cslrt-0315,now onwards he will never hurt you,do you need something
+isl-cslrt-0322,pour some more water into the glass,do you need something
+isl-cslrt-0325,prepare the bed,do you need something
+isl-cslrt-0330,serve the food,do you need something
+isl-cslrt-0332,serve the food,do you need something
+isl-cslrt-0333,serve the food,do you need something
+isl-cslrt-0343,speak softly,do you need something
+isl-cslrt-0344,speak softly,do you need something
+isl-cslrt-0351,take care of yourself,do you need something
+isl-cslrt-0352,tell me truth,do you need something
+isl-cslrt-0354,tell me truth,do you need something
+isl-cslrt-0356,thank you so much,do you need something
+isl-cslrt-0359,thank you so much,do you need something
+isl-cslrt-0361,that is so kind of you,do you need something
+isl-cslrt-0364,that is so kind of you,do you need something
+isl-cslrt-0366,try to understand,do you need something
+isl-cslrt-0370,try to understand,do you need something
+isl-cslrt-0371,turn on light turn off light,do you need something
+isl-cslrt-0373,turn on light turn off light,do you need something
+isl-cslrt-0379,we are all with you,do you need something
+isl-cslrt-0382,wear the shirt,do you need something
+isl-cslrt-0384,wear the shirt,do you need something
+isl-cslrt-0388,what are you doing,do you need something
+isl-cslrt-0390,what are you doing,do you need something
+isl-cslrt-0392,what did you tell him,do you need something
+isl-cslrt-0393,what did you tell him,do you need something
+isl-cslrt-0398,what do you do,do you need something
+isl-cslrt-0400,what do you think,do you need something
+isl-cslrt-0401,what do you think,do you need something
+isl-cslrt-0406,what do you want to become,do you need something
+isl-cslrt-0413,what happened,do you need something
+isl-cslrt-0414,what have you planned for your career,do you need something
+isl-cslrt-0417,what is your phone number,do you need something
+isl-cslrt-0419,what is your phone number,do you need something
+isl-cslrt-0425,what you want,do you need something
+isl-cslrt-0426,when will the train leave,do you need something
+isl-cslrt-0431,where are you from,do you need something
+isl-cslrt-0434,where are you from,do you need something
+isl-cslrt-0436,who are you,do you need something
+isl-cslrt-0439,who are you,do you need something
+isl-cslrt-0442,why are you angry,do you need something
+isl-cslrt-0446,why are you crying,do you need something
+isl-cslrt-0448,why are you crying,do you need something
+isl-cslrt-0450,why are you disappointed,do you need something
+isl-cslrt-0452,why are you disappointed,do you need something
+isl-cslrt-0456,you are bad,do you need something
+isl-cslrt-0459,you are bad,do you need something
+isl-cslrt-0460,you are bad,do you need something
+isl-cslrt-0462,you are good,do you need something
+isl-cslrt-0465,you are good,do you need something
+isl-cslrt-0467,you are welcome,do you need something
+isl-cslrt-0470,you are welcome,do you need something
+isl-cslrt-0475,you can do it,do you need something
+isl-cslrt-0480,you need a medicine, take this one,do you need something
+isl-cslrt-0484,you need a medicine, take this one,do you need something
+isl-cslrt-0486,This place is beautiful,do you need something
+isl-cslrt-0488,are you hiding something,do you need something
+isl-cslrt-0490,can i help you,do you need something
+isl-cslrt-0493,congratulations,do you need something
+isl-cslrt-0498,do not hurt me,do you need something
+isl-cslrt-0504,had your food,do you need something
+isl-cslrt-0510,hi how are you,do you need something
+isl-cslrt-0512,how can i help you,do you need something
+isl-cslrt-0515,how old are you,do you need something
+isl-cslrt-0521,i am fine. thank you sir,do you need something
+isl-cslrt-0526,i am sitting in the class,do you need something
+isl-cslrt-0531,i can not help you there,do you need something
+isl-cslrt-0533,i do not like it,do you need something
+isl-cslrt-0539,i promise,do you need something
+isl-cslrt-0541,i somehow got to know about it,do you need something
+isl-cslrt-0543,it does not make any difference to me,do you need something
+isl-cslrt-0545,let him take time,do you need something
+isl-cslrt-0547,nice to meet you,do you need something
+isl-cslrt-0549,pour some more water into the glass,do you need something
+isl-cslrt-0552,shall we go outside,do you need something
+isl-cslrt-0553,speak softly,do you need something
+isl-cslrt-0554,take care of yourself,do you need something
+isl-cslrt-0560,we are all with you,do you need something
+isl-cslrt-0564,what do you do,do you need something
+isl-cslrt-0570,when will the train leave,do you need something
+isl-cslrt-0573,why are you angry,do you need something
+isl-cslrt-0580,you do anything, i do not care,do you need something
+isl-cslrt-0584,are you free today,do you need something
+isl-cslrt-0589,comb your hair,do you need something
+isl-cslrt-0593,do not abuse him,do you need something
+isl-cslrt-0603,he is on the way,do you need something
+isl-cslrt-0606,help me,do you need something
+isl-cslrt-0608,how are things,do you need something
+isl-cslrt-0614,i am afraid of that,do you need something
+isl-cslrt-0617,i am feeling cold,do you need something
+isl-cslrt-0619,i am hungry,do you need something
+isl-cslrt-0620,i am in dilemma what to do,do you need something
+isl-cslrt-0622,i am really grateful,do you need something
+isl-cslrt-0625,i am suffering from fever,do you need something
+isl-cslrt-0632,i enjoyed a lot,do you need something
+isl-cslrt-0643,my name is xxxxxxxx,do you need something
+isl-cslrt-0645,now onwards he will never hurt you,do you need something
+isl-cslrt-0647,prepare the bed,do you need something
+isl-cslrt-0649,shall we go outside,do you need something
+isl-cslrt-0663,what do you want to become,do you need something
+isl-cslrt-0664,what happened,do you need something
+isl-cslrt-0667,what you want,do you need something
+isl-cslrt-0677,you can do it,do you need something
+isl-cslrt-0678,you do anything, i do not care,do you need something

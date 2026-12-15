@@ -1,0 +1,205 @@
+id,label_true,label_pred
+isl-cslrt-0001,He is going into the room,he came by train
+isl-cslrt-0002,He is going into the room,i somehow got to know about it
+isl-cslrt-0003,He is going into the room,we are all with you
+isl-cslrt-0006,This place is beautiful,we are all with you
+isl-cslrt-0008,This place is beautiful,i somehow got to know about it
+isl-cslrt-0012,are you free today,we are all with you
+isl-cslrt-0016,are you hiding something,we are all with you
+isl-cslrt-0021,bring water for me,i am in dilemma what to do
+isl-cslrt-0022,bring water for me,i somehow got to know about it
+isl-cslrt-0027,can i help you,we are all with you
+isl-cslrt-0028,can i help you,i somehow got to know about it
+isl-cslrt-0033,can you repeat that please,i somehow got to know about it
+isl-cslrt-0034,can you repeat that please,he came by train
+isl-cslrt-0040,comb your hair,i somehow got to know about it
+isl-cslrt-0042,congratulations,we are all with you
+isl-cslrt-0048,could you please talk slower,he came by train
+isl-cslrt-0050,could you please talk slower,we are all with you
+isl-cslrt-0052,do me a favour,i somehow got to know about it
+isl-cslrt-0054,do me a favour,he came by train
+isl-cslrt-0060,do not abuse him,he came by train
+isl-cslrt-0062,do not be stubborn,we are all with you
+isl-cslrt-0064,do not be stubborn,i am in dilemma what to do
+isl-cslrt-0067,do not hurt me,we are all with you
+isl-cslrt-0070,do not make me angry,he came by train
+isl-cslrt-0072,do not make me angry,i somehow got to know about it
+isl-cslrt-0078,do not take it to the heart,i somehow got to know about it
+isl-cslrt-0079,do not take it to the heart,he came by train
+isl-cslrt-0080,do not worry,we are all with you
+isl-cslrt-0081,do not worry,he came by train
+isl-cslrt-0085,do you need something,we are all with you
+isl-cslrt-0086,do you need something,he came by train
+isl-cslrt-0092,go and sleep,we are all with you
+isl-cslrt-0094,go and sleep,i somehow got to know about it
+isl-cslrt-0095,go and sleep,i somehow got to know about it
+isl-cslrt-0100,had your food,i somehow got to know about it
+isl-cslrt-0101,he came by train,i somehow got to know about it
+isl-cslrt-0103,he came by train,he came by train
+isl-cslrt-0106,he is on the way,he came by train
+isl-cslrt-0110,he she is my friend,he came by train
+isl-cslrt-0114,he she is my friend,he came by train
+isl-cslrt-0116,he would be coming today,i somehow got to know about it
+isl-cslrt-0118,he would be coming today,he came by train
+isl-cslrt-0120,help me,we are all with you
+isl-cslrt-0129,hi how are you,i somehow got to know about it
+isl-cslrt-0132,how are things,i somehow got to know about it
+isl-cslrt-0136,how can i help you,we are all with you
+isl-cslrt-0140,how can i trust you,he came by train
+isl-cslrt-0143,how can i trust you,i somehow got to know about it
+isl-cslrt-0145,how dare you,i somehow got to know about it
+isl-cslrt-0146,how dare you,he came by train
+isl-cslrt-0151,how old are you,we are all with you
+isl-cslrt-0154,i am (age),he came by train
+isl-cslrt-0156,i am (age),i somehow got to know about it
+isl-cslrt-0158,i am afraid of that,i somehow got to know about it
+isl-cslrt-0163,i am crying,he came by train
+isl-cslrt-0167,i am crying,he came by train
+isl-cslrt-0170,i am feeling bored,he came by train
+isl-cslrt-0171,i am feeling bored,we are all with you
+isl-cslrt-0173,i am feeling cold,he came by train
+isl-cslrt-0181,i am fine. thank you sir,we are all with you
+isl-cslrt-0184,i am hungry,i somehow got to know about it
+isl-cslrt-0190,i am in dilemma what to do,i somehow got to know about it
+isl-cslrt-0194,i am not really sure,i somehow got to know about it
+isl-cslrt-0196,i am not really sure,he came by train
+isl-cslrt-0202,i am really grateful,we are all with you
+isl-cslrt-0207,i am sitting in the class,we are all with you
+isl-cslrt-0210,i am so sorry to hear that,he came by train
+isl-cslrt-0211,i am so sorry to hear that,i somehow got to know about it
+isl-cslrt-0213,i am suffering from fever,i somehow got to know about it
+isl-cslrt-0219,i am tired,i somehow got to know about it
+isl-cslrt-0221,i am tired,he came by train
+isl-cslrt-0224,i am very happy,we are all with you
+isl-cslrt-0225,i am very happy,we are all with you
+isl-cslrt-0230,i can not help you there,i somehow got to know about it
+isl-cslrt-0234,i do not agree,he came by train
+isl-cslrt-0235,i do not agree,i somehow got to know about it
+isl-cslrt-0237,i do not like it,i somehow got to know about it
+isl-cslrt-0242,i do not mean it,he came by train
+isl-cslrt-0245,i do not mean it,we are all with you
+isl-cslrt-0251,i enjoyed a lot,i somehow got to know about it
+isl-cslrt-0252,i enjoyed a lot,we are all with you
+isl-cslrt-0254,i got hurt,i somehow got to know about it
+isl-cslrt-0258,i got hurt,can you repeat that please
+isl-cslrt-0260,i like you i love you,he came by train
+isl-cslrt-0261,i like you i love you,we are all with you
+isl-cslrt-0264,i like you i love you,we are all with you
+isl-cslrt-0265,i need water,i somehow got to know about it
+isl-cslrt-0268,i need water,he came by train
+isl-cslrt-0270,i promise,we are all with you
+isl-cslrt-0278,i really appreciate it,he came by train
+isl-cslrt-0279,i really appreciate it,we are all with you
+isl-cslrt-0284,i somehow got to know about it,he came by train
+isl-cslrt-0287,i was stopped by some one,he came by train
+isl-cslrt-0288,i was stopped by some one,i somehow got to know about it
+isl-cslrt-0293,it does not make any difference to me,we are all with you
+isl-cslrt-0296,it was nice chatting with you,we are all with you
+isl-cslrt-0298,it was nice chatting with you,he came by train
+isl-cslrt-0301,let him take time,i somehow got to know about it
+isl-cslrt-0309,my name is xxxxxxxx,we are all with you
+isl-cslrt-0310,nice to meet you,we are all with you
+isl-cslrt-0315,now onwards he will never hurt you,we are all with you
+isl-cslrt-0322,pour some more water into the glass,i somehow got to know about it
+isl-cslrt-0325,prepare the bed,i somehow got to know about it
+isl-cslrt-0330,serve the food,we are all with you
+isl-cslrt-0332,serve the food,he came by train
+isl-cslrt-0333,serve the food,we are all with you
+isl-cslrt-0343,speak softly,i somehow got to know about it
+isl-cslrt-0344,speak softly,we are all with you
+isl-cslrt-0351,take care of yourself,i somehow got to know about it
+isl-cslrt-0352,tell me truth,we are all with you
+isl-cslrt-0354,tell me truth,we are all with you
+isl-cslrt-0356,thank you so much,we are all with you
+isl-cslrt-0359,thank you so much,he came by train
+isl-cslrt-0361,that is so kind of you,he came by train
+isl-cslrt-0364,that is so kind of you,we are all with you
+isl-cslrt-0366,try to understand,i somehow got to know about it
+isl-cslrt-0370,try to understand,we are all with you
+isl-cslrt-0371,turn on light turn off light,i somehow got to know about it
+isl-cslrt-0373,turn on light turn off light,he came by train
+isl-cslrt-0379,we are all with you,i somehow got to know about it
+isl-cslrt-0382,wear the shirt,we are all with you
+isl-cslrt-0384,wear the shirt,he came by train
+isl-cslrt-0388,what are you doing,i somehow got to know about it
+isl-cslrt-0390,what are you doing,i somehow got to know about it
+isl-cslrt-0392,what did you tell him,he came by train
+isl-cslrt-0393,what did you tell him,we are all with you
+isl-cslrt-0398,what do you do,i somehow got to know about it
+isl-cslrt-0400,what do you think,i somehow got to know about it
+isl-cslrt-0401,what do you think,he came by train
+isl-cslrt-0406,what do you want to become,he came by train
+isl-cslrt-0413,what happened,we are all with you
+isl-cslrt-0414,what have you planned for your career,we are all with you
+isl-cslrt-0417,what is your phone number,i somehow got to know about it
+isl-cslrt-0419,what is your phone number,he came by train
+isl-cslrt-0425,what you want,i somehow got to know about it
+isl-cslrt-0426,when will the train leave,he came by train
+isl-cslrt-0431,where are you from,he came by train
+isl-cslrt-0434,where are you from,he came by train
+isl-cslrt-0436,who are you,he came by train
+isl-cslrt-0439,who are you,he came by train
+isl-cslrt-0442,why are you angry,he came by train
+isl-cslrt-0446,why are you crying,he came by train
+isl-cslrt-0448,why are you crying,i am in dilemma what to do
+isl-cslrt-0450,why are you disappointed,i somehow got to know about it
+isl-cslrt-0452,why are you disappointed,we are all with you
+isl-cslrt-0456,you are bad,we are all with you
+isl-cslrt-0459,you are bad,he came by train
+isl-cslrt-0460,you are bad,he came by train
+isl-cslrt-0462,you are good,i somehow got to know about it
+isl-cslrt-0465,you are good,we are all with you
+isl-cslrt-0467,you are welcome,we are all with you
+isl-cslrt-0470,you are welcome,he came by train
+isl-cslrt-0475,you can do it,we are all with you
+isl-cslrt-0480,you need a medicine, take this one,we are all with you
+isl-cslrt-0484,you need a medicine, take this one,i somehow got to know about it
+isl-cslrt-0486,This place is beautiful,he came by train
+isl-cslrt-0488,are you hiding something,we are all with you
+isl-cslrt-0490,can i help you,i somehow got to know about it
+isl-cslrt-0493,congratulations,he came by train
+isl-cslrt-0498,do not hurt me,i somehow got to know about it
+isl-cslrt-0504,had your food,i somehow got to know about it
+isl-cslrt-0510,hi how are you,i somehow got to know about it
+isl-cslrt-0512,how can i help you,i somehow got to know about it
+isl-cslrt-0515,how old are you,he came by train
+isl-cslrt-0521,i am fine. thank you sir,i am in dilemma what to do
+isl-cslrt-0526,i am sitting in the class,we are all with you
+isl-cslrt-0531,i can not help you there,we are all with you
+isl-cslrt-0533,i do not like it,we are all with you
+isl-cslrt-0539,i promise,we are all with you
+isl-cslrt-0541,i somehow got to know about it,he came by train
+isl-cslrt-0543,it does not make any difference to me,i somehow got to know about it
+isl-cslrt-0545,let him take time,we are all with you
+isl-cslrt-0547,nice to meet you,i somehow got to know about it
+isl-cslrt-0549,pour some more water into the glass,i somehow got to know about it
+isl-cslrt-0552,shall we go outside,i somehow got to know about it
+isl-cslrt-0553,speak softly,he came by train
+isl-cslrt-0554,take care of yourself,i somehow got to know about it
+isl-cslrt-0560,we are all with you,he came by train
+isl-cslrt-0564,what do you do,we are all with you
+isl-cslrt-0570,when will the train leave,i somehow got to know about it
+isl-cslrt-0573,why are you angry,we are all with you
+isl-cslrt-0580,you do anything, i do not care,we are all with you
+isl-cslrt-0584,are you free today,we are all with you
+isl-cslrt-0589,comb your hair,i somehow got to know about it
+isl-cslrt-0593,do not abuse him,i somehow got to know about it
+isl-cslrt-0603,he is on the way,we are all with you
+isl-cslrt-0606,help me,he came by train
+isl-cslrt-0608,how are things,we are all with you
+isl-cslrt-0614,i am afraid of that,i somehow got to know about it
+isl-cslrt-0617,i am feeling cold,we are all with you
+isl-cslrt-0619,i am hungry,we are all with you
+isl-cslrt-0620,i am in dilemma what to do,we are all with you
+isl-cslrt-0622,i am really grateful,i somehow got to know about it
+isl-cslrt-0625,i am suffering from fever,i somehow got to know about it
+isl-cslrt-0632,i enjoyed a lot,we are all with you
+isl-cslrt-0643,my name is xxxxxxxx,we are all with you
+isl-cslrt-0645,now onwards he will never hurt you,we are all with you
+isl-cslrt-0647,prepare the bed,i somehow got to know about it
+isl-cslrt-0649,shall we go outside,i somehow got to know about it
+isl-cslrt-0663,what do you want to become,he came by train
+isl-cslrt-0664,what happened,we are all with you
+isl-cslrt-0667,what you want,he came by train
+isl-cslrt-0677,you can do it,he came by train
+isl-cslrt-0678,you do anything, i do not care,we are all with you

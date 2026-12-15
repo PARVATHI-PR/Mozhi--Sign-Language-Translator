@@ -1,0 +1,204 @@
+{"id": "isl-cslrt-0001", "label": "He is going into the room", "class_id": 0, "hand_features": "features/00001_hand.npy", "proposed_features": "features/00001_proposed.npy"}
+{"id": "isl-cslrt-0002", "label": "He is going into the room", "class_id": 0, "hand_features": "features/00002_hand.npy", "proposed_features": "features/00002_proposed.npy"}
+{"id": "isl-cslrt-0003", "label": "He is going into the room", "class_id": 0, "hand_features": "features/00003_hand.npy", "proposed_features": "features/00003_proposed.npy"}
+{"id": "isl-cslrt-0006", "label": "This place is beautiful", "class_id": 2, "hand_features": "features/00006_hand.npy", "proposed_features": "features/00006_proposed.npy"}
+{"id": "isl-cslrt-0008", "label": "This place is beautiful", "class_id": 2, "hand_features": "features/00008_hand.npy", "proposed_features": "features/00008_proposed.npy"}
+{"id": "isl-cslrt-0012", "label": "are you free today", "class_id": 3, "hand_features": "features/00012_hand.npy", "proposed_features": "features/00012_proposed.npy"}
+{"id": "isl-cslrt-0016", "label": "are you hiding something", "class_id": 4, "hand_features": "features/00016_hand.npy", "proposed_features": "features/00016_proposed.npy"}
+{"id": "isl-cslrt-0021", "label": "bring water for me", "class_id": 5, "hand_features": "features/00021_hand.npy", "proposed_features": "features/00021_proposed.npy"}
+{"id": "isl-cslrt-0022", "label": "bring water for me", "class_id": 5, "hand_features": "features/00022_hand.npy", "proposed_features": "features/00022_proposed.npy"}
+{"id": "isl-cslrt-0027", "label": "can i help you", "class_id": 6, "hand_features": "features/00027_hand.npy", "proposed_features": "features/00027_proposed.npy"}
+{"id": "isl-cslrt-0028", "label": "can i help you", "class_id": 6, "hand_features": "features/00028_hand.npy", "proposed_features": "features/00028_proposed.npy"}
+{"id": "isl-cslrt-0033", "label": "can you repeat that please", "class_id": 7, "hand_features": "features/00033_hand.npy", "proposed_features": "features/00033_proposed.npy"}
+{"id": "isl-cslrt-0034", "label": "can you repeat that please", "class_id": 7, "hand_features": "features/00034_hand.npy", "proposed_features": "features/00034_proposed.npy"}
+{"id": "isl-cslrt-0040", "label": "comb your hair", "class_id": 8, "hand_features": "features/00040_hand.npy", "proposed_features": "features/00040_proposed.npy"}
+{"id": "isl-cslrt-0042", "label": "congratulations", "class_id": 9, "hand_features": "features/00042_hand.npy", "proposed_features": "features/00042_proposed.npy"}
+{"id": "isl-cslrt-0048", "label": "could you please talk slower", "class_id": 10, "hand_features": "features/00048_hand.npy", "proposed_features": "features/00048_proposed.npy"}
+{"id": "isl-cslrt-0050", "label": "could you please talk slower", "class_id": 10, "hand_features": "features/00050_hand.npy", "proposed_features": "features/00050_proposed.npy"}
+{"id": "isl-cslrt-0052", "label": "do me a favour", "class_id": 11, "hand_features": "features/00052_hand.npy", "proposed_features": "features/00052_proposed.npy"}
+{"id": "isl-cslrt-0054", "label": "do me a favour", "class_id": 11, "hand_features": "features/00054_hand.npy", "proposed_features": "features/00054_proposed.npy"}
+{"id": "isl-cslrt-0060", "label": "do not abuse him", "class_id": 12, "hand_features": "features/00060_hand.npy", "proposed_features": "features/00060_proposed.npy"}
+{"id": "isl-cslrt-0062", "label": "do not be stubborn", "class_id": 13, "hand_features": "features/00062_hand.npy", "proposed_features": "features/00062_proposed.npy"}
+{"id": "isl-cslrt-0064", "label": "do not be stubborn", "class_id": 13, "hand_features": "features/00064_hand.npy", "proposed_features": "features/00064_proposed.npy"}
+{"id": "isl-cslrt-0067", "label": "do not hurt me", "class_id": 14, "hand_features": "features/00067_hand.npy", "proposed_features": "features/00067_proposed.npy"}
+{"id": "isl-cslrt-0070", "label": "do not make me angry", "class_id": 15, "hand_features": "features/00070_hand.npy", "proposed_features": "features/00070_proposed.npy"}
+{"id": "isl-cslrt-0072", "label": "do not make me angry", "class_id": 15, "hand_features": "features/00072_hand.npy", "proposed_features": "features/00072_proposed.npy"}
+{"id": "isl-cslrt-0078", "label": "do not take it to the heart", "class_id": 16, "hand_features": "features/00078_hand.npy", "proposed_features": "features/00078_proposed.npy"}
+{"id": "isl-cslrt-0079", "label": "do not take it to the heart", "class_id": 16, "hand_features": "features/00079_hand.npy", "proposed_features": "features/00079_proposed.npy"}
+{"id": "isl-cslrt-0080", "label": "do not worry", "class_id": 17, "hand_features": "features/00080_hand.npy", "proposed_features": "features/00080_proposed.npy"}
+{"id": "isl-cslrt-0081", "label": "do not worry", "class_id": 17, "hand_features": "features/00081_hand.npy", "proposed_features": "features/00081_proposed.npy"}
+{"id": "isl-cslrt-0085", "label": "do you need something", "class_id": 18, "hand_features": "features/00085_hand.npy", "proposed_features": "features/00085_proposed.npy"}
+{"id": "isl-cslrt-0086", "label": "do you need something", "class_id": 18, "hand_features": "features/00086_hand.npy", "proposed_features": "features/00086_proposed.npy"}
+{"id": "isl-cslrt-0092", "label": "go and sleep", "class_id": 19, "hand_features": "features/00092_hand.npy", "proposed_features": "features/00092_proposed.npy"}
+{"id": "isl-cslrt-0094", "label": "go and sleep", "class_id": 19, "hand_features": "features/00094_hand.npy", "proposed_features": "features/00094_proposed.npy"}
+{"id": "isl-cslrt-0095", "label": "go and sleep", "class_id": 19, "hand_features": "features/00095_hand.npy", "proposed_features": "features/00095_proposed.npy"}
+{"id": "isl-cslrt-0100", "label": "had your food", "class_id": 20, "hand_features": "features/00100_hand.npy", "proposed_features": "features/00100_proposed.npy"}
+{"id": "isl-cslrt-0101", "label": "he came by train", "class_id": 21, "hand_features": "features/00101_hand.npy", "proposed_features": "features/00101_proposed.npy"}
+{"id": "isl-cslrt-0103", "label": "he came by train", "class_id": 21, "hand_features": "features/00103_hand.npy", "proposed_features": "features/00103_proposed.npy"}
+{"id": "isl-cslrt-0106", "label": "he is on the way", "class_id": 22, "hand_features": "features/00106_hand.npy", "proposed_features": "features/00106_proposed.npy"}
+{"id": "isl-cslrt-0110", "label": "he she is my friend", "class_id": 23, "hand_features": "features/00110_hand.npy", "proposed_features": "features/00110_proposed.npy"}
+{"id": "isl-cslrt-0114", "label": "he she is my friend", "class_id": 23, "hand_features": "features/00114_hand.npy", "proposed_features": "features/00114_proposed.npy"}
+{"id": "isl-cslrt-0116", "label": "he would be coming today", "class_id": 24, "hand_features": "features/00116_hand.npy", "proposed_features": "features/00116_proposed.npy"}
+{"id": "isl-cslrt-0118", "label": "he would be coming today", "class_id": 24, "hand_features": "features/00118_hand.npy", "proposed_features": "features/00118_proposed.npy"}
+{"id": "isl-cslrt-0120", "label": "help me", "class_id": 25, "hand_features": "features/00120_hand.npy", "proposed_features": "features/00120_proposed.npy"}
+{"id": "isl-cslrt-0129", "label": "hi how are you", "class_id": 26, "hand_features": "features/00129_hand.npy", "proposed_features": "features/00129_proposed.npy"}
+{"id": "isl-cslrt-0132", "label": "how are things", "class_id": 27, "hand_features": "features/00132_hand.npy", "proposed_features": "features/00132_proposed.npy"}
+{"id": "isl-cslrt-0136", "label": "how can i help you", "class_id": 28, "hand_features": "features/00136_hand.npy", "proposed_features": "features/00136_proposed.npy"}
+{"id": "isl-cslrt-0140", "label": "how can i trust you", "class_id": 29, "hand_features": "features/00140_hand.npy", "proposed_features": "features/00140_proposed.npy"}
+{"id": "isl-cslrt-0143", "label": "how can i trust you", "class_id": 29, "hand_features": "features/00143_hand.npy", "proposed_features": "features/00143_proposed.npy"}
+{"id": "isl-cslrt-0145", "label": "how dare you", "class_id": 30, "hand_features": "features/00145_hand.npy", "proposed_features": "features/00145_proposed.npy"}
+{"id": "isl-cslrt-0146", "label": "how dare you", "class_id": 30, "hand_features": "features/00146_hand.npy", "proposed_features": "features/00146_proposed.npy"}
+{"id": "isl-cslrt-0151", "label": "how old are you", "class_id": 31, "hand_features": "features/00151_hand.npy", "proposed_features": "features/00151_proposed.npy"}
+{"id": "isl-cslrt-0154", "label": "i am (age)", "class_id": 32, "hand_features": "features/00154_hand.npy", "proposed_features": "features/00154_proposed.npy"}
+{"id": "isl-cslrt-0156", "label": "i am (age)", "class_id": 32, "hand_features": "features/00156_hand.npy", "proposed_features": "features/00156_proposed.npy"}
+{"id": "isl-cslrt-0158", "label": "i am afraid of that", "class_id": 33, "hand_features": "features/00158_hand.npy", "proposed_features": "features/00158_proposed.npy"}
+{"id": "isl-cslrt-0163", "label": "i am crying", "class_id": 34, "hand_features": "features/00163_hand.npy", "proposed_features": "features/00163_proposed.npy"}
+{"id": "isl-cslrt-0167", "label": "i am crying", "class_id": 34, "hand_features": "features/00167_hand.npy", "proposed_features": "features/00167_proposed.npy"}
+{"id": "isl-cslrt-0170", "label": "i am feeling bored", "class_id": 35, "hand_features": "features/00170_hand.npy", "proposed_features": "features/00170_proposed.npy"}
+{"id": "isl-cslrt-0171", "label": "i am feeling bored", "class_id": 35, "hand_features": "features/00171_hand.npy", "proposed_features": "features/00171_proposed.npy"}
+{"id": "isl-cslrt-0173", "label": "i am feeling cold", "class_id": 36, "hand_features": "features/00173_hand.npy", "proposed_features": "features/00173_proposed.npy"}
+{"id": "isl-cslrt-0181", "label": "i am fine. thank you sir", "class_id": 37, "hand_features": "features/00181_hand.npy", "proposed_features": "features/00181_proposed.npy"}
+{"id": "isl-cslrt-0184", "label": "i am hungry", "class_id": 38, "hand_features": "features/00184_hand.npy", "proposed_features": "features/00184_proposed.npy"}
+{"id": "isl-cslrt-0190", "label": "i am in dilemma what to do", "class_id": 39, "hand_features": "features/00190_hand.npy", "proposed_features": "features/00190_proposed.npy"}
+{"id": "isl-cslrt-0194", "label": "i am not really sure", "class_id": 40, "hand_features": "features/00194_hand.npy", "proposed_features": "features/00194_proposed.npy"}
+{"id": "isl-cslrt-0196", "label": "i am not really sure", "class_id": 40, "hand_features": "features/00196_hand.npy", "proposed_features": "features/00196_proposed.npy"}
+{"id": "isl-cslrt-0202", "label": "i am really grateful", "class_id": 41, "hand_features": "features/00202_hand.npy", "proposed_features": "features/00202_proposed.npy"}
+{"id": "isl-cslrt-0207", "label": "i am sitting in the class", "class_id": 42, "hand_features": "features/00207_hand.npy", "proposed_features": "features/00207_proposed.npy"}
+{"id": "isl-cslrt-0210", "label": "i am so sorry to hear that", "class_id": 43, "hand_features": "features/00210_hand.npy", "proposed_features": "features/00210_proposed.npy"}
+{"id": "isl-cslrt-0211", "label": "i am so sorry to hear that", "class_id": 43, "hand_features": "features/00211_hand.npy", "proposed_features": "features/00211_proposed.npy"}
+{"id": "isl-cslrt-0213", "label": "i am suffering from fever", "class_id": 44, "hand_features": "features/00213_hand.npy", "proposed_features": "features/00213_proposed.npy"}
+{"id": "isl-cslrt-0219", "label": "i am tired", "class_id": 45, "hand_features": "features/00219_hand.npy", "proposed_features": "features/00219_proposed.npy"}
+{"id": "isl-cslrt-0221", "label": "i am tired", "class_id": 45, "hand_features": "features/00221_hand.npy", "proposed_features": "features/00221_proposed.npy"}
+{"id": "isl-cslrt-0224", "label": "i am very happy", "class_id": 46, "hand_features": "features/00224_hand.npy", "proposed_features": "features/00224_proposed.npy"}
+{"id": "isl-cslrt-0225", "label": "i am very happy", "class_id": 46, "hand_features": "features/00225_hand.npy", "proposed_features": "features/00225_proposed.npy"}
+{"id": "isl-cslrt-0230", "label": "i can not help you there", "class_id": 47, "hand_features": "features/00230_hand.npy", "proposed_features": "features/00230_proposed.npy"}
+{"id": "isl-cslrt-0234", "label": "i do not agree", "class_id": 48, "hand_features": "features/00234_hand.npy", "proposed_features": "features/00234_proposed.npy"}
+{"id": "isl-cslrt-0235", "label": "i do not agree", "class_id": 48, "hand_features": "features/00235_hand.npy", "proposed_features": "features/00235_proposed.npy"}
+{"id": "isl-cslrt-0237", "label": "i do not like it", "class_id": 49, "hand_features": "features/00237_hand.npy", "proposed_features": "features/00237_proposed.npy"}
+{"id": "isl-cslrt-0242", "label": "i do not mean it", "class_id": 50, "hand_features": "features/00242_hand.npy", "proposed_features": "features/00242_proposed.npy"}
+{"id": "isl-cslrt-0245", "label": "i do not mean it", "class_id": 50, "hand_features": "features/00245_hand.npy", "proposed_features": "features/00245_proposed.npy"}
+{"id": "isl-cslrt-0251", "label": "i enjoyed a lot", "class_id": 52, "hand_features": "features/00251_hand.npy", "proposed_features": "features/00251_proposed.npy"}
+{"id": "isl-cslrt-0252", "label": "i enjoyed a lot", "class_id": 52, "hand_features": "features/00252_hand.npy", "proposed_features": "features/00252_proposed.npy"}
+{"id": "isl-cslrt-0254", "label": "i got hurt", "class_id": 53, "hand_features": "features/00254_hand.npy", "proposed_features": "features/00254_proposed.npy"}
+{"id": "isl-cslrt-0258", "label": "i got hurt", "class_id": 53, "hand_features": "features/00258_hand.npy", "proposed_features": "features/00258_proposed.npy"}
+{"id": "isl-cslrt-0260", "label": "i like you i love you", "class_id": 54, "hand_features": "features/00260_hand.npy", "proposed_features": "features/00260_proposed.npy"}
+{"id": "isl-cslrt-0261", "label": "i like you i love you", "class_id": 54, "hand_features": "features/00261_hand.npy", "proposed_features": "features/00261_proposed.npy"}
+{"id": "isl-cslrt-0264", "label": "i like you i love you", "class_id": 54, "hand_features": "features/00264_hand.npy", "proposed_features": "features/00264_proposed.npy"}
+{"id": "isl-cslrt-0265", "label": "i need water", "class_id": 55, "hand_features": "features/00265_hand.npy", "proposed_features": "features/00265_proposed.npy"}
+{"id": "isl-cslrt-0268", "label": "i need water", "class_id": 55, "hand_features": "features/00268_hand.npy", "proposed_features": "features/00268_proposed.npy"}
+{"id": "isl-cslrt-0270", "label": "i promise", "class_id": 56, "hand_features": "features/00270_hand.npy", "proposed_features": "features/00270_proposed.npy"}
+{"id": "isl-cslrt-0278", "label": "i really appreciate it", "class_id": 57, "hand_features": "features/00278_hand.npy", "proposed_features": "features/00278_proposed.npy"}
+{"id": "isl-cslrt-0279", "label": "i really appreciate it", "class_id": 57, "hand_features": "features/00279_hand.npy", "proposed_features": "features/00279_proposed.npy"}
+{"id": "isl-cslrt-0284", "label": "i somehow got to know about it", "class_id": 58, "hand_features": "features/00284_hand.npy", "proposed_features": "features/00284_proposed.npy"}
+{"id": "isl-cslrt-0287", "label": "i was stopped by some one", "class_id": 59, "hand_features": "features/00287_hand.npy", "proposed_features": "features/00287_proposed.npy"}
+{"id": "isl-cslrt-0288", "label": "i was stopped by some one", "class_id": 59, "hand_features": "features/00288_hand.npy", "proposed_features": "features/00288_proposed.npy"}
+{"id": "isl-cslrt-0293", "label": "it does not make any difference to me", "class_id": 60, "hand_features": "features/00293_hand.npy", "proposed_features": "features/00293_proposed.npy"}
+{"id": "isl-cslrt-0296", "label": "it was nice chatting with you", "class_id": 61, "hand_features": "features/00296_hand.npy", "proposed_features": "features/00296_proposed.npy"}
+{"id": "isl-cslrt-0298", "label": "it was nice chatting with you", "class_id": 61, "hand_features": "features/00298_hand.npy", "proposed_features": "features/00298_proposed.npy"}
+{"id": "isl-cslrt-0301", "label": "let him take time", "class_id": 62, "hand_features": "features/00301_hand.npy", "proposed_features": "features/00301_proposed.npy"}
+{"id": "isl-cslrt-0309", "label": "my name is xxxxxxxx", "class_id": 63, "hand_features": "features/00309_hand.npy", "proposed_features": "features/00309_proposed.npy"}
+{"id": "isl-cslrt-0310", "label": "nice to meet you", "class_id": 64, "hand_features": "features/00310_hand.npy", "proposed_features": "features/00310_proposed.npy"}
+{"id": "isl-cslrt-0315", "label": "now onwards he will never hurt you", "class_id": 65, "hand_features": "features/00315_hand.npy", "proposed_features": "features/00315_proposed.npy"}
+{"id": "isl-cslrt-0322", "label": "pour some more water into the glass", "class_id": 66, "hand_features": "features/00322_hand.npy", "proposed_features": "features/00322_proposed.npy"}
+{"id": "isl-cslrt-0325", "label": "prepare the bed", "class_id": 67, "hand_features": "features/00325_hand.npy", "proposed_features": "features/00325_proposed.npy"}
+{"id": "isl-cslrt-0330", "label": "serve the food", "class_id": 68, "hand_features": "features/00330_hand.npy", "proposed_features": "features/00330_proposed.npy"}
+{"id": "isl-cslrt-0332", "label": "serve the food", "class_id": 68, "hand_features": "features/00332_hand.npy", "proposed_features": "features/00332_proposed.npy"}
+{"id": "isl-cslrt-0333", "label": "serve the food", "class_id": 68, "hand_features": "features/00333_hand.npy", "proposed_features": "features/00333_proposed.npy"}
+{"id": "isl-cslrt-0343", "label": "speak softly", "class_id": 70, "hand_features": "features/00343_hand.npy", "proposed_features": "features/00343_proposed.npy"}
+{"id": "isl-cslrt-0344", "label": "speak softly", "class_id": 70, "hand_features": "features/00344_hand.npy", "proposed_features": "features/00344_proposed.npy"}
+{"id": "isl-cslrt-0351", "label": "take care of yourself", "class_id": 71, "hand_features": "features/00351_hand.npy", "proposed_features": "features/00351_proposed.npy"}
+{"id": "isl-cslrt-0352", "label": "tell me truth", "class_id": 72, "hand_features": "features/00352_hand.npy", "proposed_features": "features/00352_proposed.npy"}
+{"id": "isl-cslrt-0354", "label": "tell me truth", "class_id": 72, "hand_features": "features/00354_hand.npy", "proposed_features": "features/00354_proposed.npy"}
+{"id": "isl-cslrt-0356", "label": "thank you so much", "class_id": 73, "hand_features": "features/00356_hand.npy", "proposed_features": "features/00356_proposed.npy"}
+{"id": "isl-cslrt-0359", "label": "thank you so much", "class_id": 73, "hand_features": "features/00359_hand.npy", "proposed_features": "features/00359_proposed.npy"}
+{"id": "isl-cslrt-0361", "label": "that is so kind of you", "class_id": 74, "hand_features": "features/00361_hand.npy", "proposed_features": "features/00361_proposed.npy"}
+{"id": "isl-cslrt-0364", "label": "that is so kind of you", "class_id": 74, "hand_features": "features/00364_hand.npy", "proposed_features": "features/00364_proposed.npy"}
+{"id": "isl-cslrt-0366", "label": "try to understand", "class_id": 75, "hand_features": "features/00366_hand.npy", "proposed_features": "features/00366_proposed.npy"}
+{"id": "isl-cslrt-0370", "label": "try to understand", "class_id": 75, "hand_features": "features/00370_hand.npy", "proposed_features": "features/00370_proposed.npy"}
+{"id": "isl-cslrt-0371", "label": "turn on light turn off light", "class_id": 76, "hand_features": "features/00371_hand.npy", "proposed_features": "features/00371_proposed.npy"}
+{"id": "isl-cslrt-0373", "label": "turn on light turn off light", "class_id": 76, "hand_features": "features/00373_hand.npy", "proposed_features": "features/00373_proposed.npy"}
+{"id": "isl-cslrt-0379", "label": "we are all with you", "class_id": 77, "hand_features": "features/00379_hand.npy", "proposed_features": "features/00379_proposed.npy"}
+{"id": "isl-cslrt-0382", "label": "wear the shirt", "class_id": 78, "hand_features": "features/00382_hand.npy", "proposed_features": "features/00382_proposed.npy"}
+{"id": "isl-cslrt-0384", "label": "wear the shirt", "class_id": 78, "hand_features": "features/00384_hand.npy", "proposed_features": "features/00384_proposed.npy"}
+{"id": "isl-cslrt-0388", "label": "what are you doing", "class_id": 79, "hand_features": "features/00388_hand.npy", "proposed_features": "features/00388_proposed.npy"}
+{"id": "isl-cslrt-0390", "label": "what are you doing", "class_id": 79, "hand_features": "features/00390_hand.npy", "proposed_features": "features/00390_proposed.npy"}
+{"id": "isl-cslrt-0392", "label": "what did you tell him", "class_id": 80, "hand_features": "features/00392_hand.npy", "proposed_features": "features/00392_proposed.npy"}
+{"id": "isl-cslrt-0393", "label": "what did you tell him", "class_id": 80, "hand_features": "features/00393_hand.npy", "proposed_features": "features/00393_proposed.npy"}
+{"id": "isl-cslrt-0398", "label": "what do you do", "class_id": 81, "hand_features": "features/00398_hand.npy", "proposed_features": "features/00398_proposed.npy"}
+{"id": "isl-cslrt-0400", "label": "what do you think", "class_id": 82, "hand_features": "features/00400_hand.npy", "proposed_features": "features/00400_proposed.npy"}
+{"id": "isl-cslrt-0401", "label": "what do you think", "class_id": 82, "hand_features": "features/00401_hand.npy", "proposed_features": "features/00401_proposed.npy"}
+{"id": "isl-cslrt-0406", "label": "what do you want to become", "class_id": 83, "hand_features": "features/00406_hand.npy", "proposed_features": "features/00406_proposed.npy"}
+{"id": "isl-cslrt-0413", "label": "what happened", "class_id": 84, "hand_features": "features/00413_hand.npy", "proposed_features": "features/00413_proposed.npy"}
+{"id": "isl-cslrt-0414", "label": "what have you planned for your career", "class_id": 85, "hand_features": "features/00414_hand.npy", "proposed_features": "features/00414_proposed.npy"}
+{"id": "isl-cslrt-0417", "label": "what is your phone number", "class_id": 86, "hand_features": "features/00417_hand.npy", "proposed_features": "features/00417_proposed.npy"}
+{"id": "isl-cslrt-0419", "label": "what is your phone number", "class_id": 86, "hand_features": "features/00419_hand.npy", "proposed_features": "features/00419_proposed.npy"}
+{"id": "isl-cslrt-0425", "label": "what you want", "class_id": 87, "hand_features": "features/00425_hand.npy", "proposed_features": "features/00425_proposed.npy"}
+{"id": "isl-cslrt-0426", "label": "when will the train leave", "class_id": 88, "hand_features": "features/00426_hand.npy", "proposed_features": "features/00426_proposed.npy"}
+{"id": "isl-cslrt-0431", "label": "where are you from", "class_id": 89, "hand_features": "features/00431_hand.npy", "proposed_features": "features/00431_proposed.npy"}
+{"id": "isl-cslrt-0434", "label": "where are you from", "class_id": 89, "hand_features": "features/00434_hand.npy", "proposed_features": "features/00434_proposed.npy"}
+{"id": "isl-cslrt-0436", "label": "who are you", "class_id": 90, "hand_features": "features/00436_hand.npy", "proposed_features": "features/00436_proposed.npy"}
+{"id": "isl-cslrt-0439", "label": "who are you", "class_id": 90, "hand_features": "features/00439_hand.npy", "proposed_features": "features/00439_proposed.npy"}
+{"id": "isl-cslrt-0442", "label": "why are you angry", "class_id": 91, "hand_features": "features/00442_hand.npy", "proposed_features": "features/00442_proposed.npy"}
+{"id": "isl-cslrt-0446", "label": "why are you crying", "class_id": 92, "hand_features": "features/00446_hand.npy", "proposed_features": "features/00446_proposed.npy"}
+{"id": "isl-cslrt-0448", "label": "why are you crying", "class_id": 92, "hand_features": "features/00448_hand.npy", "proposed_features": "features/00448_proposed.npy"}
+{"id": "isl-cslrt-0450", "label": "why are you disappointed", "class_id": 93, "hand_features": "features/00450_hand.npy", "proposed_features": "features/00450_proposed.npy"}
+{"id": "isl-cslrt-0452", "label": "why are you disappointed", "class_id": 93, "hand_features": "features/00452_hand.npy", "proposed_features": "features/00452_proposed.npy"}
+{"id": "isl-cslrt-0456", "label": "you are bad", "class_id": 94, "hand_features": "features/00456_hand.npy", "proposed_features": "features/00456_proposed.npy"}
+{"id": "isl-cslrt-0459", "label": "you are bad", "class_id": 94, "hand_features": "features/00459_hand.npy", "proposed_features": "features/00459_proposed.npy"}
+{"id": "isl-cslrt-0460", "label": "you are bad", "class_id": 94, "hand_features": "features/00460_hand.npy", "proposed_features": "features/00460_proposed.npy"}
+{"id": "isl-cslrt-0462", "label": "you are good", "class_id": 95, "hand_features": "features/00462_hand.npy", "proposed_features": "features/00462_proposed.npy"}
+{"id": "isl-cslrt-0465", "label": "you are good", "class_id": 95, "hand_features": "features/00465_hand.npy", "proposed_features": "features/00465_proposed.npy"}
+{"id": "isl-cslrt-0467", "label": "you are welcome", "class_id": 96, "hand_features": "features/00467_hand.npy", "proposed_features": "features/00467_proposed.npy"}
+{"id": "isl-cslrt-0470", "label": "you are welcome", "class_id": 96, "hand_features": "features/00470_hand.npy", "proposed_features": "features/00470_proposed.npy"}
+{"id": "isl-cslrt-0475", "label": "you can do it", "class_id": 97, "hand_features": "features/00475_hand.npy", "proposed_features": "features/00475_proposed.npy"}
+{"id": "isl-cslrt-0480", "label": "you need a medicine, take this one", "class_id": 99, "hand_features": "features/00480_hand.npy", "proposed_features": "features/00480_proposed.npy"}
+{"id": "isl-cslrt-0484", "label": "you need a medicine, take this one", "class_id": 99, "hand_features": "features/00484_hand.npy", "proposed_features": "features/00484_proposed.npy"}
+{"id": "isl-cslrt-0486", "label": "This place is beautiful", "class_id": 2, "hand_features": "features/00486_hand.npy", "proposed_features": "features/00486_proposed.npy"}
+{"id": "isl-cslrt-0488", "label": "are you hiding something", "class_id": 4, "hand_features": "features/00488_hand.npy", "proposed_features": "features/00488_proposed.npy"}
+{"id": "isl-cslrt-0490", "label": "can i help you", "class_id": 6, "hand_features": "features/00490_hand.npy", "proposed_features": "features/00490_proposed.npy"}
+{"id": "isl-cslrt-0493", "label": "congratulations", "class_id": 9, "hand_features": "features/00493_hand.npy", "proposed_features": "features/00493_proposed.npy"}
+{"id": "isl-cslrt-0498", "label": "do not hurt me", "class_id": 14, "hand_features": "features/00498_hand.npy", "proposed_features": "features/00498_proposed.npy"}
+{"id": "isl-cslrt-0504", "label": "had your food", "class_id": 20, "hand_features": "features/00504_hand.npy", "proposed_features": "features/00504_proposed.npy"}
+{"id": "isl-cslrt-0510", "label": "hi how are you", "class_id": 26, "hand_features": "features/00510_hand.npy", "proposed_features": "features/00510_proposed.npy"}
+{"id": "isl-cslrt-0512", "label": "how can i help you", "class_id": 28, "hand_features": "features/00512_hand.npy", "proposed_features": "features/00512_proposed.npy"}
+{"id": "isl-cslrt-0515", "label": "how old are you", "class_id": 31, "hand_features": "features/00515_hand.npy", "proposed_features": "features/00515_proposed.npy"}
+{"id": "isl-cslrt-0521", "label": "i am fine. thank you sir", "class_id": 37, "hand_features": "features/00521_hand.npy", "proposed_features": "features/00521_proposed.npy"}
+{"id": "isl-cslrt-0526", "label": "i am sitting in the class", "class_id": 42, "hand_features": "features/00526_hand.npy", "proposed_features": "features/00526_proposed.npy"}
+{"id": "isl-cslrt-0531", "label": "i can not help you there", "class_id": 47, "hand_features": "features/00531_hand.npy", "proposed_features": "features/00531_proposed.npy"}
+{"id": "isl-cslrt-0533", "label": "i do not like it", "class_id": 49, "hand_features": "features/00533_hand.npy", "proposed_features": "features/00533_proposed.npy"}
+{"id": "isl-cslrt-0539", "label": "i promise", "class_id": 56, "hand_features": "features/00539_hand.npy", "proposed_features": "features/00539_proposed.npy"}
+{"id": "isl-cslrt-0541", "label": "i somehow got to know about it", "class_id": 58, "hand_features": "features/00541_hand.npy", "proposed_features": "features/00541_proposed.npy"}
+{"id": "isl-cslrt-0543", "label": "it does not make any difference to me", "class_id": 60, "hand_features": "features/00543_hand.npy", "proposed_features": "features/00543_proposed.npy"}
+{"id": "isl-cslrt-0545", "label": "let him take time", "class_id": 62, "hand_features": "features/00545_hand.npy", "proposed_features": "features/00545_proposed.npy"}
+{"id": "isl-cslrt-0547", "label": "nice to meet you", "class_id": 64, "hand_features": "features/00547_hand.npy", "proposed_features": "features/00547_proposed.npy"}
+{"id": "isl-cslrt-0549", "label": "pour some more water into the glass", "class_id": 66, "hand_features": "features/00549_hand.npy", "proposed_features": "features/00549_proposed.npy"}
+{"id": "isl-cslrt-0552", "label": "shall we go outside", "class_id": 69, "hand_features": "features/00552_hand.npy", "proposed_features": "features/00552_proposed.npy"}
+{"id": "isl-cslrt-0553", "label": "speak softly", "class_id": 70, "hand_features": "features/00553_hand.npy", "proposed_features": "features/00553_proposed.npy"}
+{"id": "isl-cslrt-0554", "label": "take care of yourself", "class_id": 71, "hand_features": "features/00554_hand.npy", "proposed_features": "features/00554_proposed.npy"}
+{"id": "isl-cslrt-0560", "label": "we are all with you", "class_id": 77, "hand_features": "features/00560_hand.npy", "proposed_features": "features/00560_proposed.npy"}
+{"id": "isl-cslrt-0564", "label": "what do you do", "class_id": 81, "hand_features": "features/00564_hand.npy", "proposed_features": "features/00564_proposed.npy"}
+{"id": "isl-cslrt-0570", "label": "when will the train leave", "class_id": 88, "hand_features": "features/00570_hand.npy", "proposed_features": "features/00570_proposed.npy"}
+{"id": "isl-cslrt-0573", "label": "why are you angry", "class_id": 91, "hand_features": "features/00573_hand.npy", "proposed_features": "features/00573_proposed.npy"}
+{"id": "isl-cslrt-0580", "label": "you do anything, i do not care", "class_id": 98, "hand_features": "features/00580_hand.npy", "proposed_features": "features/00580_proposed.npy"}
+{"id": "isl-cslrt-0584", "label": "are you free today", "class_id": 3, "hand_features": "features/00584_hand.npy", "proposed_features": "features/00584_proposed.npy"}
+{"id": "isl-cslrt-0589", "label": "comb your hair", "class_id": 8, "hand_features": "features/00589_hand.npy", "proposed_features": "features/00589_proposed.npy"}
+{"id": "isl-cslrt-0593", "label": "do not abuse him", "class_id": 12, "hand_features": "features/00593_hand.npy", "proposed_features": "features/00593_proposed.npy"}
+{"id": "isl-cslrt-0603", "label": "he is on the way", "class_id": 22, "hand_features": "features/00603_hand.npy", "proposed_features": "features/00603_proposed.npy"}
+{"id": "isl-cslrt-0606", "label": "help me", "class_id": 25, "hand_features": "features/00606_hand.npy", "proposed_features": "features/00606_proposed.npy"}
+{"id": "isl-cslrt-0608", "label": "how are things", "class_id": 27, "hand_features": "features/00608_hand.npy", "proposed_features": "features/00608_proposed.npy"}
+{"id": "isl-cslrt-0614", "label": "i am afraid of that", "class_id": 33, "hand_features": "features/00614_hand.npy", "proposed_features": "features/00614_proposed.npy"}
+{"id": "isl-cslrt-0617", "label": "i am feeling cold", "class_id": 36, "hand_features": "features/00617_hand.npy", "proposed_features": "features/00617_proposed.npy"}
+{"id": "isl-cslrt-0619", "label": "i am hungry", "class_id": 38, "hand_features": "features/00619_hand.npy", "proposed_features": "features/00619_proposed.npy"}
+{"id": "isl-cslrt-0620", "label": "i am in dilemma what to do", "class_id": 39, "hand_features": "features/00620_hand.npy", "proposed_features": "features/00620_proposed.npy"}
+{"id": "isl-cslrt-0622", "label": "i am really grateful", "class_id": 41, "hand_features": "features/00622_hand.npy", "proposed_features": "features/00622_proposed.npy"}
+{"id": "isl-cslrt-0625", "label": "i am suffering from fever", "class_id": 44, "hand_features": "features/00625_hand.npy", "proposed_features": "features/00625_proposed.npy"}
+{"id": "isl-cslrt-0632", "label": "i enjoyed a lot", "class_id": 52, "hand_features": "features/00632_hand.npy", "proposed_features": "features/00632_proposed.npy"}
+{"id": "isl-cslrt-0643", "label": "my name is xxxxxxxx", "class_id": 63, "hand_features": "features/00643_hand.npy", "proposed_features": "features/00643_proposed.npy"}
+{"id": "isl-cslrt-0645", "label": "now onwards he will never hurt you", "class_id": 65, "hand_features": "features/00645_hand.npy", "proposed_features": "features/00645_proposed.npy"}
+{"id": "isl-cslrt-0647", "label": "prepare the bed", "class_id": 67, "hand_features": "features/00647_hand.npy", "proposed_features": "features/00647_proposed.npy"}
+{"id": "isl-cslrt-0649", "label": "shall we go outside", "class_id": 69, "hand_features": "features/00649_hand.npy", "proposed_features": "features/00649_proposed.npy"}
+{"id": "isl-cslrt-0663", "label": "what do you want to become", "class_id": 83, "hand_features": "features/00663_hand.npy", "proposed_features": "features/00663_proposed.npy"}
+{"id": "isl-cslrt-0664", "label": "what happened", "class_id": 84, "hand_features": "features/00664_hand.npy", "proposed_features": "features/00664_proposed.npy"}
+{"id": "isl-cslrt-0667", "label": "what you want", "class_id": 87, "hand_features": "features/00667_hand.npy", "proposed_features": "features/00667_proposed.npy"}
+{"id": "isl-cslrt-0677", "label": "you can do it", "class_id": 97, "hand_features": "features/00677_hand.npy", "proposed_features": "features/00677_proposed.npy"}
+{"id": "isl-cslrt-0678", "label": "you do anything, i do not care", "class_id": 98, "hand_features": "features/00678_hand.npy", "proposed_features": "features/00678_proposed.npy"}
