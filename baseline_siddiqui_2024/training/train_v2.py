@@ -28,12 +28,30 @@ import torch
 from torch import nn
 from torch.utils.data import DataLoader, Dataset
 
-from models.proposed_v2 import ProposedV2
+import torch.nn.functional as F
+
+from models.proposed_v2 import build_model
 from preprocessing.landmark_norm import OUT_FEATURES, augment, transform
 
 DEFAULTS = dict(epochs=150, batch_size=16, lr=2e-3, weight_decay=0.05, label_smoothing=0.1,
-                mixup=0.2, mirror_p=0.3, warmup=8)
-MODEL_DEFAULTS = dict(dim=160, hidden=128, dropout=0.35, input_dropout=0.1)
+                mixup=0.2, mirror_p=0.3, warmup=8, signcl=0.0, signcl_temp=0.1)
+MODEL_DEFAULTS = dict(arch='gru', dim=160, hidden=128, dropout=0.35, input_dropout=0.1)
+
+
+def supcon_loss(e1, e2, y, temp):
+    """SignCL-style supervised contrastive loss (Ye et al., NeurIPS 2024).
+
+    Two augmented views per clip; same-phrase embeddings are pulled together and
+    different-phrase embeddings pushed apart, reducing representation density.
+    """
+    z = F.normalize(torch.cat([e1, e2]), dim=-1)
+    labels = torch.cat([y, y])
+    sim = z @ z.t() / temp
+    self_mask = torch.eye(len(z), dtype=torch.bool)
+    sim = sim.masked_fill(self_mask, -1e9)
+    pos = (labels[:, None] == labels[None, :]) & ~self_mask
+    log_prob = sim - torch.logsumexp(sim, dim=1, keepdim=True)
+    return -(log_prob * pos).sum(1).div(pos.sum(1).clamp_min(1)).mean()
 
 
 def read_rows(path):
@@ -41,20 +59,24 @@ def read_rows(path):
 
 
 class AugmentedSet(Dataset):
-    def __init__(self, raws, labels, train, mirror_p, seed):
+    def __init__(self, raws, labels, train, mirror_p, seed, two_views=False):
         self.raws, self.labels, self.train, self.mirror_p = raws, labels, train, mirror_p
+        self.two_views = two_views
         self.rng = np.random.default_rng(seed)
         self.cached = None if train else [transform(r) for r in raws]
 
     def __len__(self):
         return len(self.raws)
 
+    def _view(self, i):
+        return torch.from_numpy(transform(augment(self.raws[i], self.rng, self.mirror_p)))
+
     def __getitem__(self, i):
-        if self.train:
-            x = transform(augment(self.raws[i], self.rng, self.mirror_p))
-        else:
-            x = self.cached[i]
-        return torch.from_numpy(x), int(self.labels[i])
+        if not self.train:
+            return torch.from_numpy(self.cached[i]), int(self.labels[i])
+        if self.two_views:
+            return self._view(i), self._view(i), int(self.labels[i])
+        return self._view(i), int(self.labels[i])
 
 
 def set_seed(seed):
@@ -63,9 +85,12 @@ def set_seed(seed):
 
 def train_one(raws, labels, n_classes, hp, mcfg, seed, eval_raws=None, eval_labels=None, log=None):
     set_seed(seed)
-    ds = AugmentedSet(raws, labels, True, hp['mirror_p'], seed)
+    two_views = hp['signcl'] > 0
+    ds = AugmentedSet(raws, labels, True, hp['mirror_p'], seed, two_views)
     dl = DataLoader(ds, batch_size=hp['batch_size'], shuffle=True, drop_last=len(ds) > hp['batch_size'])
-    model = ProposedV2(n_classes, OUT_FEATURES, **mcfg)
+    model = build_model(n_classes, OUT_FEATURES, **mcfg)
+    if hp['mixup'] > 0 and (two_views or mcfg.get('arch') == 'mska'):
+        raise ValueError('mixup is only supported for arch=gru without --signcl')
     opt = torch.optim.AdamW(model.parameters(), lr=hp['lr'], weight_decay=hp['weight_decay'])
     steps = hp['epochs'] * len(dl)
     warm = hp['warmup'] * len(dl)
@@ -75,14 +100,19 @@ def train_one(raws, labels, n_classes, hp, mcfg, seed, eval_raws=None, eval_labe
     history = []
     for epoch in range(1, hp['epochs'] + 1):
         model.train(); losses = []
-        for x, y in dl:
+        for batch in dl:
+            x, y = batch[0], batch[-1]
             if hp['mixup'] > 0:
                 lam = float(np.random.beta(hp['mixup'], hp['mixup']))
                 perm = torch.randperm(len(x))
                 z = model(lam * x + (1 - lam) * x[perm])
                 loss = lam * lossfn(z, y) + (1 - lam) * lossfn(z, y[perm])
             else:
-                loss = lossfn(model(x), y)
+                loss = model.aux_loss(x, y, lossfn)
+                if loss is None:
+                    loss = lossfn(model(x), y)
+            if two_views:
+                loss = loss + hp['signcl'] * supcon_loss(model.embed(x), model.embed(batch[1]), y, hp['signcl_temp'])
             opt.zero_grad(set_to_none=True); loss.backward()
             nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             opt.step(); sched.step(); losses.append(loss.item())
