@@ -1,0 +1,12 @@
+{"id": "isl-cslrt-0040", "label": "comb your hair", "class_id": 5, "hand_features": "features/00040_hand.npy", "proposed_features": "features/00040_proposed.npy", "source_class_id": 8}
+{"id": "isl-cslrt-0048", "label": "could you please talk slower", "class_id": 3, "hand_features": "features/00048_hand.npy", "proposed_features": "features/00048_proposed.npy", "source_class_id": 10}
+{"id": "isl-cslrt-0050", "label": "could you please talk slower", "class_id": 3, "hand_features": "features/00050_hand.npy", "proposed_features": "features/00050_proposed.npy", "source_class_id": 10}
+{"id": "isl-cslrt-0062", "label": "do not be stubborn", "class_id": 2, "hand_features": "features/00062_hand.npy", "proposed_features": "features/00062_proposed.npy", "source_class_id": 13}
+{"id": "isl-cslrt-0064", "label": "do not be stubborn", "class_id": 2, "hand_features": "features/00064_hand.npy", "proposed_features": "features/00064_proposed.npy", "source_class_id": 13}
+{"id": "isl-cslrt-0301", "label": "let him take time", "class_id": 0, "hand_features": "features/00301_hand.npy", "proposed_features": "features/00301_proposed.npy", "source_class_id": 62}
+{"id": "isl-cslrt-0309", "label": "my name is xxxxxxxx", "class_id": 1, "hand_features": "features/00309_hand.npy", "proposed_features": "features/00309_proposed.npy", "source_class_id": 63}
+{"id": "isl-cslrt-0480", "label": "you need a medicine, take this one", "class_id": 4, "hand_features": "features/00480_hand.npy", "proposed_features": "features/00480_proposed.npy", "source_class_id": 99}
+{"id": "isl-cslrt-0484", "label": "you need a medicine, take this one", "class_id": 4, "hand_features": "features/00484_hand.npy", "proposed_features": "features/00484_proposed.npy", "source_class_id": 99}
+{"id": "isl-cslrt-0545", "label": "let him take time", "class_id": 0, "hand_features": "features/00545_hand.npy", "proposed_features": "features/00545_proposed.npy", "source_class_id": 62}
+{"id": "isl-cslrt-0589", "label": "comb your hair", "class_id": 5, "hand_features": "features/00589_hand.npy", "proposed_features": "features/00589_proposed.npy", "source_class_id": 8}
+{"id": "isl-cslrt-0643", "label": "my name is xxxxxxxx", "class_id": 1, "hand_features": "features/00643_hand.npy", "proposed_features": "features/00643_proposed.npy", "source_class_id": 63}

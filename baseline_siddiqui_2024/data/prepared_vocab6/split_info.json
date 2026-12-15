@@ -1,0 +1,26 @@
+{
+  "source_split": "data\\prepared_70_30",
+  "n_phrases": 6,
+  "labels": [
+    "let him take time",
+    "my name is xxxxxxxx",
+    "do not be stubborn",
+    "could you please talk slower",
+    "you need a medicine, take this one",
+    "comb your hair"
+  ],
+  "selection_rule": "training-only repeated 3-fold LR probe recall, greedy with max pairwise confusion",
+  "max_confusion": 0.05,
+  "seed": 42,
+  "probe_cv_recall_train_only": {
+    "let him take time": 0.56,
+    "my name is xxxxxxxx": 0.56,
+    "do not be stubborn": 0.55,
+    "could you please talk slower": 0.48,
+    "you need a medicine, take this one": 0.48,
+    "comb your hair": 0.44
+  },
+  "train": 29,
+  "test": 12,
+  "split_status": "same clip membership as source split; clip-stratified; signer status unknown"
+}
