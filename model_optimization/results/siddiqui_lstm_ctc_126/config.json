@@ -1,0 +1,20 @@
+{
+  "experiment_id": "siddiqui_lstm_ctc_126",
+  "architecture": "siddiqui_lstm_ctc_adaptation",
+  "feature_set": "hands only 126D, resampled to 30 frames",
+  "feature_column": "features_hand30",
+  "input_dim": 126,
+  "lstm_units": [
+    64,
+    128,
+    64
+  ],
+  "batch_size": 8,
+  "epochs": 10,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 5.0,
+  "scheduler": "linear_decay_to_0.01",
+  "seed": 42,
+  "note": "CTC sequence-output adaptation; not exact paper reproduction."
+}

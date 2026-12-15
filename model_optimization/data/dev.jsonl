@@ -1,0 +1,97 @@
+{"id": "dev_0000", "phrase_label": "He is going into the room", "features_hp": "features/dev_0000_hp.npy", "features_hand": "features/dev_0000_hand.npy", "glosses": ["HE", "GO", "INTO", "ROOM"]}
+{"id": "dev_0001", "phrase_label": "This place is beautiful", "features_hp": "features/dev_0001_hp.npy", "features_hand": "features/dev_0001_hand.npy", "glosses": ["THIS", "PLACE", "BEAUTIFUL"]}
+{"id": "dev_0002", "phrase_label": "are you free today", "features_hp": "features/dev_0002_hp.npy", "features_hand": "features/dev_0002_hand.npy", "glosses": ["YOU", "FREE", "TODAY"]}
+{"id": "dev_0003", "phrase_label": "are you hiding something", "features_hp": "features/dev_0003_hp.npy", "features_hand": "features/dev_0003_hand.npy", "glosses": ["YOU", "HIDE", "SOMETHING"]}
+{"id": "dev_0004", "phrase_label": "bring water for me", "features_hp": "features/dev_0004_hp.npy", "features_hand": "features/dev_0004_hand.npy", "glosses": ["BRING", "WATER", "ME"]}
+{"id": "dev_0005", "phrase_label": "can i help you", "features_hp": "features/dev_0005_hp.npy", "features_hand": "features/dev_0005_hand.npy", "glosses": ["I", "HELP", "YOU"]}
+{"id": "dev_0006", "phrase_label": "can you repeat that please", "features_hp": "features/dev_0006_hp.npy", "features_hand": "features/dev_0006_hand.npy", "glosses": ["YOU", "REPEAT", "PLEASE"]}
+{"id": "dev_0007", "phrase_label": "comb your hair", "features_hp": "features/dev_0007_hp.npy", "features_hand": "features/dev_0007_hand.npy", "glosses": ["COMB", "YOU", "HAIR"]}
+{"id": "dev_0008", "phrase_label": "congratulations", "features_hp": "features/dev_0008_hp.npy", "features_hand": "features/dev_0008_hand.npy", "glosses": ["CONGRATULATIIONS"]}
+{"id": "dev_0009", "phrase_label": "could you please talk slower", "features_hp": "features/dev_0009_hp.npy", "features_hand": "features/dev_0009_hand.npy", "glosses": ["YOU", "PLEASE", "TALK", "SLOWER"]}
+{"id": "dev_0010", "phrase_label": "do me a favour", "features_hp": "features/dev_0010_hp.npy", "features_hand": "features/dev_0010_hand.npy", "glosses": ["DO", "ME", "FAVOUR"]}
+{"id": "dev_0011", "phrase_label": "do not abuse him", "features_hp": "features/dev_0011_hp.npy", "features_hand": "features/dev_0011_hand.npy", "glosses": ["DONOT", "ABUSE", "HIM"]}
+{"id": "dev_0012", "phrase_label": "do not be stubborn", "features_hp": "features/dev_0012_hp.npy", "features_hand": "features/dev_0012_hand.npy", "glosses": ["DONOT", "BE", "STUBBORN"]}
+{"id": "dev_0013", "phrase_label": "do not hurt me", "features_hp": "features/dev_0013_hp.npy", "features_hand": "features/dev_0013_hand.npy", "glosses": ["DONOT", "HURT", "ME"]}
+{"id": "dev_0014", "phrase_label": "do not make me angry", "features_hp": "features/dev_0014_hp.npy", "features_hand": "features/dev_0014_hand.npy", "glosses": ["DO", "NOT", "MAKE", "ME", "ANGRY"]}
+{"id": "dev_0015", "phrase_label": "do not take it to the heart", "features_hp": "features/dev_0015_hp.npy", "features_hand": "features/dev_0015_hand.npy", "glosses": ["DO", "NOT", "TAKE", "IT", "HEART"]}
+{"id": "dev_0016", "phrase_label": "do not worry", "features_hp": "features/dev_0016_hp.npy", "features_hand": "features/dev_0016_hand.npy", "glosses": ["DO", "NOT", "WORRY"]}
+{"id": "dev_0017", "phrase_label": "do you need something", "features_hp": "features/dev_0017_hp.npy", "features_hand": "features/dev_0017_hand.npy", "glosses": ["DO", "YOU", "NEED", "SOMETHING"]}
+{"id": "dev_0018", "phrase_label": "go and sleep", "features_hp": "features/dev_0018_hp.npy", "features_hand": "features/dev_0018_hand.npy", "glosses": ["GO", "SLEEP"]}
+{"id": "dev_0019", "phrase_label": "had your food", "features_hp": "features/dev_0019_hp.npy", "features_hand": "features/dev_0019_hand.npy", "glosses": ["YOUR", "FOOD"]}
+{"id": "dev_0020", "phrase_label": "he came by train", "features_hp": "features/dev_0020_hp.npy", "features_hand": "features/dev_0020_hand.npy", "glosses": ["HE", "CAME", "TRAIN"]}
+{"id": "dev_0021", "phrase_label": "he is on the way", "features_hp": "features/dev_0021_hp.npy", "features_hand": "features/dev_0021_hand.npy", "glosses": ["HE", "ON", "WAY"]}
+{"id": "dev_0022", "phrase_label": "he she is my friend", "features_hp": "features/dev_0022_hp.npy", "features_hand": "features/dev_0022_hand.npy", "glosses": ["HE", "SHE", "MY", "FRIEND"]}
+{"id": "dev_0023", "phrase_label": "he would be coming today", "features_hp": "features/dev_0023_hp.npy", "features_hand": "features/dev_0023_hand.npy", "glosses": ["HE", "COMING", "TODAY"]}
+{"id": "dev_0024", "phrase_label": "help me", "features_hp": "features/dev_0024_hp.npy", "features_hand": "features/dev_0024_hand.npy", "glosses": ["HELP", "ME"]}
+{"id": "dev_0025", "phrase_label": "hi how are you", "features_hp": "features/dev_0025_hp.npy", "features_hand": "features/dev_0025_hand.npy", "glosses": ["HI", "HOW", "YOU"]}
+{"id": "dev_0026", "phrase_label": "how are things", "features_hp": "features/dev_0026_hp.npy", "features_hand": "features/dev_0026_hand.npy", "glosses": ["HOW", "THINGS"]}
+{"id": "dev_0027", "phrase_label": "how can i help you", "features_hp": "features/dev_0027_hp.npy", "features_hand": "features/dev_0027_hand.npy", "glosses": ["HOW", "I", "HELP", "YOU"]}
+{"id": "dev_0028", "phrase_label": "how can i trust you", "features_hp": "features/dev_0028_hp.npy", "features_hand": "features/dev_0028_hand.npy", "glosses": ["HOW", "I", "TRUST", "YOU"]}
+{"id": "dev_0029", "phrase_label": "how dare you", "features_hp": "features/dev_0029_hp.npy", "features_hand": "features/dev_0029_hand.npy", "glosses": ["HOW", "DARE", "YOU"]}
+{"id": "dev_0030", "phrase_label": "how old are you", "features_hp": "features/dev_0030_hp.npy", "features_hand": "features/dev_0030_hand.npy", "glosses": ["HOW", "OLD", "YOU"]}
+{"id": "dev_0031", "phrase_label": "i am (age)", "features_hp": "features/dev_0031_hp.npy", "features_hand": "features/dev_0031_hand.npy", "glosses": ["I", "(AGE)"]}
+{"id": "dev_0032", "phrase_label": "i am afraid of that", "features_hp": "features/dev_0032_hp.npy", "features_hand": "features/dev_0032_hand.npy", "glosses": ["I", "AFRAID", "THAT"]}
+{"id": "dev_0033", "phrase_label": "i am crying", "features_hp": "features/dev_0033_hp.npy", "features_hand": "features/dev_0033_hand.npy", "glosses": ["I", "CRY"]}
+{"id": "dev_0034", "phrase_label": "i am feeling bored", "features_hp": "features/dev_0034_hp.npy", "features_hand": "features/dev_0034_hand.npy", "glosses": ["I", "FEELING", "BORED"]}
+{"id": "dev_0035", "phrase_label": "i am feeling cold", "features_hp": "features/dev_0035_hp.npy", "features_hand": "features/dev_0035_hand.npy", "glosses": ["I", "FEELING", "COLD"]}
+{"id": "dev_0036", "phrase_label": "i am fine. thank you sir", "features_hp": "features/dev_0036_hp.npy", "features_hand": "features/dev_0036_hand.npy", "glosses": ["I", "FINE.", "THANK", "YOU", "SIR"]}
+{"id": "dev_0037", "phrase_label": "i am hungry", "features_hp": "features/dev_0037_hp.npy", "features_hand": "features/dev_0037_hand.npy", "glosses": ["I", "HUNGRY"]}
+{"id": "dev_0038", "phrase_label": "i am in dilemma what to do", "features_hp": "features/dev_0038_hp.npy", "features_hand": "features/dev_0038_hand.npy", "glosses": ["I", "IN", "DILEMMA", "WHAT", "TO", "DO"]}
+{"id": "dev_0039", "phrase_label": "i am not really sure", "features_hp": "features/dev_0039_hp.npy", "features_hand": "features/dev_0039_hand.npy", "glosses": ["I", "NOT", "REALLY", "SURE"]}
+{"id": "dev_0040", "phrase_label": "i am really grateful", "features_hp": "features/dev_0040_hp.npy", "features_hand": "features/dev_0040_hand.npy", "glosses": ["I", "REALLY", "GRATEFUL"]}
+{"id": "dev_0041", "phrase_label": "i am sitting in the class", "features_hp": "features/dev_0041_hp.npy", "features_hand": "features/dev_0041_hand.npy", "glosses": ["I", "SITTING", "IN", "THE", "CLASS"]}
+{"id": "dev_0042", "phrase_label": "i am so sorry to hear that", "features_hp": "features/dev_0042_hp.npy", "features_hand": "features/dev_0042_hand.npy", "glosses": ["I", "AM", "SO", "SORRY", "TO", "HEAR", "THAT"]}
+{"id": "dev_0043", "phrase_label": "i am suffering from fever", "features_hp": "features/dev_0043_hp.npy", "features_hand": "features/dev_0043_hand.npy", "glosses": ["I", "SUFFERING", "FROM", "FEVER"]}
+{"id": "dev_0044", "phrase_label": "i am tired", "features_hp": "features/dev_0044_hp.npy", "features_hand": "features/dev_0044_hand.npy", "glosses": ["I", "TIRED"]}
+{"id": "dev_0045", "phrase_label": "i am very happy", "features_hp": "features/dev_0045_hp.npy", "features_hand": "features/dev_0045_hand.npy", "glosses": ["I", "VERY", "HAPPY"]}
+{"id": "dev_0046", "phrase_label": "i can not help you there", "features_hp": "features/dev_0046_hp.npy", "features_hand": "features/dev_0046_hand.npy", "glosses": ["I", "NOT", "HELP", "YOU", "THERE"]}
+{"id": "dev_0047", "phrase_label": "i do not agree", "features_hp": "features/dev_0047_hp.npy", "features_hand": "features/dev_0047_hand.npy", "glosses": ["I", "DONOT", "AGREE"]}
+{"id": "dev_0048", "phrase_label": "i do not like it", "features_hp": "features/dev_0048_hp.npy", "features_hand": "features/dev_0048_hand.npy", "glosses": ["I", "DO", "NOT", "LIKE", "IT"]}
+{"id": "dev_0049", "phrase_label": "i do not mean it", "features_hp": "features/dev_0049_hp.npy", "features_hand": "features/dev_0049_hand.npy", "glosses": ["I", "DO", "NOT", "MEAN", "IT"]}
+{"id": "dev_0050", "phrase_label": "i enjoyed a lot", "features_hp": "features/dev_0050_hp.npy", "features_hand": "features/dev_0050_hand.npy", "glosses": ["I", "ENJOYED", "A", "LOT"]}
+{"id": "dev_0051", "phrase_label": "i got hurt", "features_hp": "features/dev_0051_hp.npy", "features_hand": "features/dev_0051_hand.npy", "glosses": ["I", "GOT", "HURT"]}
+{"id": "dev_0052", "phrase_label": "i like you i love you", "features_hp": "features/dev_0052_hp.npy", "features_hand": "features/dev_0052_hand.npy", "glosses": ["I", "LIKE", "YOU", "I", "LOVE", "YOU"]}
+{"id": "dev_0053", "phrase_label": "i need water", "features_hp": "features/dev_0053_hp.npy", "features_hand": "features/dev_0053_hand.npy", "glosses": ["I", "NEED", "WATER"]}
+{"id": "dev_0054", "phrase_label": "i promise", "features_hp": "features/dev_0054_hp.npy", "features_hand": "features/dev_0054_hand.npy", "glosses": ["I", "PROMISE"]}
+{"id": "dev_0055", "phrase_label": "i really appreciate it", "features_hp": "features/dev_0055_hp.npy", "features_hand": "features/dev_0055_hand.npy", "glosses": ["I", "REALLY", "APPRECIATE", "IT"]}
+{"id": "dev_0056", "phrase_label": "i somehow got to know about it", "features_hp": "features/dev_0056_hp.npy", "features_hand": "features/dev_0056_hand.npy", "glosses": ["I", "SOMEHOW", "GOT", "KNOW", "ABOUT", "IT"]}
+{"id": "dev_0057", "phrase_label": "i was stopped by some one", "features_hp": "features/dev_0057_hp.npy", "features_hand": "features/dev_0057_hand.npy", "glosses": ["I", "STOPPED", "BY", "SOMEONE"]}
+{"id": "dev_0058", "phrase_label": "it does not make any difference to me", "features_hp": "features/dev_0058_hp.npy", "features_hand": "features/dev_0058_hand.npy", "glosses": ["IT", "DO", "NOT", "MAKE", "ANY", "DIFFERENCE", "TO", "ME"]}
+{"id": "dev_0059", "phrase_label": "it was nice chatting with you", "features_hp": "features/dev_0059_hp.npy", "features_hand": "features/dev_0059_hand.npy", "glosses": ["IT", "NICE", "CHAT", "WITH", "YOU"]}
+{"id": "dev_0060", "phrase_label": "let him take time", "features_hp": "features/dev_0060_hp.npy", "features_hand": "features/dev_0060_hand.npy", "glosses": ["LET", "HIM", "TAKE", "TIME"]}
+{"id": "dev_0061", "phrase_label": "my name is xxxxxxxx", "features_hp": "features/dev_0061_hp.npy", "features_hand": "features/dev_0061_hand.npy", "glosses": ["MY", "NAME", "XXXXXXXX"]}
+{"id": "dev_0062", "phrase_label": "nice to meet you", "features_hp": "features/dev_0062_hp.npy", "features_hand": "features/dev_0062_hand.npy", "glosses": ["NICE", "MEET", "YOU"]}
+{"id": "dev_0063", "phrase_label": "now onwards he will never hurt you", "features_hp": "features/dev_0063_hp.npy", "features_hand": "features/dev_0063_hand.npy", "glosses": ["NOW", "ONWARDS", "HE", "NEVER", "HURT", "YOU"]}
+{"id": "dev_0064", "phrase_label": "pour some more water into the glass", "features_hp": "features/dev_0064_hp.npy", "features_hand": "features/dev_0064_hand.npy", "glosses": ["POUR", "SOME", "MORE", "WATER", "INTO", "THE", "GLASS"]}
+{"id": "dev_0065", "phrase_label": "prepare the bed", "features_hp": "features/dev_0065_hp.npy", "features_hand": "features/dev_0065_hand.npy", "glosses": ["PREPARE", "BED"]}
+{"id": "dev_0066", "phrase_label": "serve the food", "features_hp": "features/dev_0066_hp.npy", "features_hand": "features/dev_0066_hand.npy", "glosses": ["SERVE", "FOOD"]}
+{"id": "dev_0067", "phrase_label": "shall we go outside", "features_hp": "features/dev_0067_hp.npy", "features_hand": "features/dev_0067_hand.npy", "glosses": ["WE", "GO", "OUTSIDE"]}
+{"id": "dev_0068", "phrase_label": "speak softly", "features_hp": "features/dev_0068_hp.npy", "features_hand": "features/dev_0068_hand.npy", "glosses": ["SPEAK", "SOFTLY"]}
+{"id": "dev_0069", "phrase_label": "take care of yourself", "features_hp": "features/dev_0069_hp.npy", "features_hand": "features/dev_0069_hand.npy", "glosses": ["TAKE", "CARE", "OF", "YOURSELF"]}
+{"id": "dev_0070", "phrase_label": "tell me truth", "features_hp": "features/dev_0070_hp.npy", "features_hand": "features/dev_0070_hand.npy", "glosses": ["TELL", "ME", "TRUTH"]}
+{"id": "dev_0071", "phrase_label": "thank you so much", "features_hp": "features/dev_0071_hp.npy", "features_hand": "features/dev_0071_hand.npy", "glosses": ["THANK", "YOU", "SO", "MUCH"]}
+{"id": "dev_0072", "phrase_label": "that is so kind of you", "features_hp": "features/dev_0072_hp.npy", "features_hand": "features/dev_0072_hand.npy", "glosses": ["THAT", "KIND", "YOU"]}
+{"id": "dev_0073", "phrase_label": "try to understand", "features_hp": "features/dev_0073_hp.npy", "features_hand": "features/dev_0073_hand.npy", "glosses": ["TRY", "TO", "UNDERSTAND"]}
+{"id": "dev_0074", "phrase_label": "turn on light turn off light", "features_hp": "features/dev_0074_hp.npy", "features_hand": "features/dev_0074_hand.npy", "glosses": ["TURN", "ON", "LIGHT", "TURN", "OFF", "LIGHT"]}
+{"id": "dev_0075", "phrase_label": "we are all with you", "features_hp": "features/dev_0075_hp.npy", "features_hand": "features/dev_0075_hand.npy", "glosses": ["WE", "ALL", "WITH", "YOU"]}
+{"id": "dev_0076", "phrase_label": "wear the shirt", "features_hp": "features/dev_0076_hp.npy", "features_hand": "features/dev_0076_hand.npy", "glosses": ["WEAR", "SHIRT"]}
+{"id": "dev_0077", "phrase_label": "what are you doing", "features_hp": "features/dev_0077_hp.npy", "features_hand": "features/dev_0077_hand.npy", "glosses": ["WHAT", "YOU", "DO"]}
+{"id": "dev_0078", "phrase_label": "what did you tell him", "features_hp": "features/dev_0078_hp.npy", "features_hand": "features/dev_0078_hand.npy", "glosses": ["WHAT", "YOU", "TELL", "HIM"]}
+{"id": "dev_0079", "phrase_label": "what do you do", "features_hp": "features/dev_0079_hp.npy", "features_hand": "features/dev_0079_hand.npy", "glosses": ["WHAT", "YOU", "DO"]}
+{"id": "dev_0080", "phrase_label": "what do you think", "features_hp": "features/dev_0080_hp.npy", "features_hand": "features/dev_0080_hand.npy", "glosses": ["WHAT", "DO", "YOU", "THINK"]}
+{"id": "dev_0081", "phrase_label": "what do you want to become", "features_hp": "features/dev_0081_hp.npy", "features_hand": "features/dev_0081_hand.npy", "glosses": ["WHAT", "DO", "YOU", "WANT", "BECOME"]}
+{"id": "dev_0082", "phrase_label": "what happened", "features_hp": "features/dev_0082_hp.npy", "features_hand": "features/dev_0082_hand.npy", "glosses": ["WHAT", "HAPPENED"]}
+{"id": "dev_0083", "phrase_label": "what is your phone number", "features_hp": "features/dev_0083_hp.npy", "features_hand": "features/dev_0083_hand.npy", "glosses": ["WHAT", "YOUR", "PHONE", "NUMBER"]}
+{"id": "dev_0084", "phrase_label": "what you want", "features_hp": "features/dev_0084_hp.npy", "features_hand": "features/dev_0084_hand.npy", "glosses": ["WHAT", "YOU", "WANT"]}
+{"id": "dev_0085", "phrase_label": "when will the train leave", "features_hp": "features/dev_0085_hp.npy", "features_hand": "features/dev_0085_hand.npy", "glosses": ["WHEN", "TRAIN", "LEAVE"]}
+{"id": "dev_0086", "phrase_label": "where are you from", "features_hp": "features/dev_0086_hp.npy", "features_hand": "features/dev_0086_hand.npy", "glosses": ["WHERE", "YOU", "FROM"]}
+{"id": "dev_0087", "phrase_label": "who are you", "features_hp": "features/dev_0087_hp.npy", "features_hand": "features/dev_0087_hand.npy", "glosses": ["WHO", "YOU"]}
+{"id": "dev_0088", "phrase_label": "why are you angry", "features_hp": "features/dev_0088_hp.npy", "features_hand": "features/dev_0088_hand.npy", "glosses": ["WHY", "YOU", "ANGRY"]}
+{"id": "dev_0089", "phrase_label": "why are you crying", "features_hp": "features/dev_0089_hp.npy", "features_hand": "features/dev_0089_hand.npy", "glosses": ["WHY", "YOU", "CRY"]}
+{"id": "dev_0090", "phrase_label": "why are you disappointed", "features_hp": "features/dev_0090_hp.npy", "features_hand": "features/dev_0090_hand.npy", "glosses": ["WHY", "YOU", "DISAPPOINTED"]}
+{"id": "dev_0091", "phrase_label": "you are bad", "features_hp": "features/dev_0091_hp.npy", "features_hand": "features/dev_0091_hand.npy", "glosses": ["YOU", "BAD"]}
+{"id": "dev_0092", "phrase_label": "you are good", "features_hp": "features/dev_0092_hp.npy", "features_hand": "features/dev_0092_hand.npy", "glosses": ["YOU", "GOOD"]}
+{"id": "dev_0093", "phrase_label": "you are welcome", "features_hp": "features/dev_0093_hp.npy", "features_hand": "features/dev_0093_hand.npy", "glosses": ["YOU", "WELCOME"]}
+{"id": "dev_0094", "phrase_label": "you can do it", "features_hp": "features/dev_0094_hp.npy", "features_hand": "features/dev_0094_hand.npy", "glosses": ["YOU", "DO", "IT"]}
+{"id": "dev_0095", "phrase_label": "you do anything, i do not care", "features_hp": "features/dev_0095_hp.npy", "features_hand": "features/dev_0095_hand.npy", "glosses": ["YOU", "DO", "ANYTHING,", "I", "DO", "NOT", "CARE"]}
+{"id": "dev_0096", "phrase_label": "you need a medicine, take this one", "features_hp": "features/dev_0096_hp.npy", "features_hand": "features/dev_0096_hand.npy", "glosses": ["YOU", "NEED", "A", "MEDICINE,", "TAKE", "THIS", "ONE"]}

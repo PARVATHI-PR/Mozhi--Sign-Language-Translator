@@ -1,0 +1,36 @@
+{
+  "experiment_id": "siddiqui_lstm_ctc_126_dedup",
+  "split": "dev",
+  "samples": 96,
+  "classes": 167,
+  "parameters": 209928,
+  "development_ctc_loss": 5.684274762868881,
+  "greedy": {
+    "wer": 1.0,
+    "cer": 1.0,
+    "sequence_accuracy": 0.0,
+    "gloss_accuracy_1_minus_wer": 0.0,
+    "substitutions": 0,
+    "insertions": 0,
+    "deletions": 340,
+    "reference_glosses": 340,
+    "reference_characters": 1503,
+    "samples": 96
+  },
+  "prefix_beam_width_10": {
+    "wer": 0.9970588235294118,
+    "cer": 0.906187624750499,
+    "sequence_accuracy": 0.0,
+    "gloss_accuracy_1_minus_wer": 0.002941176470588225,
+    "substitutions": 71,
+    "insertions": 0,
+    "deletions": 268,
+    "reference_glosses": 340,
+    "reference_characters": 1503,
+    "samples": 96
+  },
+  "inference_ms_per_sample_mean": 1.8362020976686229,
+  "inference_ms_per_sample_median": 1.5129998791962862,
+  "signer_independent": false,
+  "reference_status": "unvalidated candidate glosses; exploratory only"
+}

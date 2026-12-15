@@ -1,0 +1,13 @@
+{
+  "source": "E:\\sign_language\\work\\kd_mslrt_experiment\\_run_data",
+  "included_splits": [
+    "train",
+    "dev"
+  ],
+  "held_out_test_copied": false,
+  "input_channels_original": 276,
+  "real_channels_retained": 258,
+  "hand_channels": 126,
+  "signer_ids": "unavailable",
+  "gloss_annotation_status": "unvalidated candidate labels"
+}

@@ -1,0 +1,25 @@
+{
+  "experiment_id": "base_cnn_bigru_258_dedup",
+  "split": "train",
+  "samples": 482,
+  "training_ctc_loss": 4.260439872741699,
+  "greedy": {
+    "wer": 0.8300117233294255,
+    "cer": 0.81005291005291,
+    "sequence_accuracy": 0.0,
+    "gloss_accuracy_1_minus_wer": 0.16998827667057448,
+    "precision_micro_edit_aligned": 0.30665280665280664,
+    "recall_micro_edit_aligned": 0.17291910902696367,
+    "f1_micro_edit_aligned": 0.22113943028485758,
+    "substitutions": 662,
+    "insertions": 5,
+    "deletions": 749,
+    "matches": 295,
+    "false_positives": 667,
+    "false_negatives": 1411,
+    "reference_glosses": 1706,
+    "reference_characters": 7560,
+    "samples": 482
+  },
+  "reference_status": "unvalidated candidate glosses; exploratory only"
+}

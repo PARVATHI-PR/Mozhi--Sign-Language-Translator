@@ -1,0 +1,1 @@
+Train/dev-only feature ablation. Per-channel mean/std fit only on present train frames; missing blocks remain zero. normmask adds hand-left-slot, hand-right-slot, and pose presence indicators. No test data included.

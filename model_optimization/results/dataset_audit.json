@@ -1,0 +1,120 @@
+{
+  "samples": {
+    "train": 485,
+    "dev": 97,
+    "test": 98
+  },
+  "total_samples": 680,
+  "phrase_labels": 100,
+  "gloss_vocab_size": 167,
+  "train_classes": 100,
+  "dev_classes": 97,
+  "test_classes": 98,
+  "signer_ids_present": 0,
+  "signer_independence": "UNKNOWN; signer IDs absent from all cached rows",
+  "feature_shapes_observed": "all arrays expected [48,276]; channels 258:276 are zero padding; 258 real channels are hands+pose",
+  "finite_feature_values": true,
+  "nonfinite_count": 0,
+  "frame_count": 32640,
+  "zero_landmark_frame_counts": {
+    "hand_all_zero_frames": 7626,
+    "pose_all_zero_frames": 1,
+    "all_zero_frames": 0
+  },
+  "feature_hash_duplicate_groups": 0,
+  "feature_hash_cross_split_groups": 0,
+  "video_array_hash_duplicate_groups": 5,
+  "video_array_hash_cross_split_groups": 2,
+  "ctc_target_invalid_count": 0,
+  "pooled_student_target_invalid_count": 0,
+  "adjacent_repeated_target_tokens": 0,
+  "max_target_tokens": 8,
+  "max_target_plus_repeats": 8,
+  "blank_token_id": 0,
+  "min_phrase_samples": 1,
+  "max_phrase_samples": 9,
+  "top_glosses": [
+    [
+      "YOU",
+      276
+    ],
+    [
+      "I",
+      226
+    ],
+    [
+      "DO",
+      109
+    ],
+    [
+      "WHAT",
+      64
+    ],
+    [
+      "NOT",
+      62
+    ],
+    [
+      "IT",
+      56
+    ],
+    [
+      "ME",
+      48
+    ],
+    [
+      "HOW",
+      41
+    ],
+    [
+      "HE",
+      40
+    ],
+    [
+      "HELP",
+      29
+    ],
+    [
+      "TAKE",
+      28
+    ],
+    [
+      "TO",
+      28
+    ],
+    [
+      "DONOT",
+      26
+    ],
+    [
+      "GO",
+      22
+    ],
+    [
+      "NEED",
+      22
+    ],
+    [
+      "WATER",
+      21
+    ],
+    [
+      "THAT",
+      21
+    ],
+    [
+      "REALLY",
+      21
+    ],
+    [
+      "WHY",
+      21
+    ],
+    [
+      "HIM",
+      20
+    ]
+  ],
+  "labels_reviewed_by_signer": false,
+  "test_previously_used": true
+}

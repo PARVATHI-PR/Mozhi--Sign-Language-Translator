@@ -1,0 +1,25 @@
+{
+  "experiment_id": "ablation_lr2e4_bigru1_dedup",
+  "split": "train",
+  "samples": 482,
+  "training_ctc_loss": 4.000140229209524,
+  "greedy": {
+    "wer": 0.8300117233294255,
+    "cer": 0.8097883597883598,
+    "sequence_accuracy": 0.0,
+    "gloss_accuracy_1_minus_wer": 0.16998827667057448,
+    "precision_micro_edit_aligned": 0.30601659751037347,
+    "recall_micro_edit_aligned": 0.17291910902696367,
+    "f1_micro_edit_aligned": 0.2209737827715356,
+    "substitutions": 664,
+    "insertions": 5,
+    "deletions": 747,
+    "matches": 295,
+    "false_positives": 669,
+    "false_negatives": 1411,
+    "reference_glosses": 1706,
+    "reference_characters": 7560,
+    "samples": 482
+  },
+  "reference_status": "unvalidated candidate glosses; exploratory only"
+}

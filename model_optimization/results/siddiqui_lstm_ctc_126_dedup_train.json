@@ -1,0 +1,25 @@
+{
+  "experiment_id": "siddiqui_lstm_ctc_126_dedup",
+  "split": "train",
+  "samples": 482,
+  "training_ctc_loss": 5.709091327229484,
+  "greedy": {
+    "wer": 1.0,
+    "cer": 1.0,
+    "sequence_accuracy": 0.0,
+    "gloss_accuracy_1_minus_wer": 0.0,
+    "precision_micro_edit_aligned": 0.0,
+    "recall_micro_edit_aligned": 0.0,
+    "f1_micro_edit_aligned": 0.0,
+    "substitutions": 0,
+    "insertions": 0,
+    "deletions": 1706,
+    "matches": 0,
+    "false_positives": 0,
+    "false_negatives": 1706,
+    "reference_glosses": 1706,
+    "reference_characters": 7560,
+    "samples": 482
+  },
+  "reference_status": "unvalidated candidate glosses; exploratory only"
+}

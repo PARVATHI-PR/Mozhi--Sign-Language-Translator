@@ -1,0 +1,25 @@
+{
+  "experiment_id": "ablation_channels128_dedup",
+  "split": "train",
+  "samples": 482,
+  "training_ctc_loss": 4.3923801007818,
+  "greedy": {
+    "wer": 0.8886283704572099,
+    "cer": 0.879100529100529,
+    "sequence_accuracy": 0.0,
+    "gloss_accuracy_1_minus_wer": 0.11137162954279012,
+    "precision_micro_edit_aligned": 0.3941908713692946,
+    "recall_micro_edit_aligned": 0.11137162954279015,
+    "f1_micro_edit_aligned": 0.17367458866544788,
+    "substitutions": 292,
+    "insertions": 0,
+    "deletions": 1224,
+    "matches": 190,
+    "false_positives": 292,
+    "false_negatives": 1516,
+    "reference_glosses": 1706,
+    "reference_characters": 7560,
+    "samples": 482
+  },
+  "reference_status": "unvalidated candidate glosses; exploratory only"
+}

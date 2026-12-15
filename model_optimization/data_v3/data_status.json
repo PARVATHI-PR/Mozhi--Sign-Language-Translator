@@ -1,0 +1,43 @@
+{
+  "source": "E:\\sign_language\\work\\kd_mslrt_experiment\\_run_data",
+  "included_splits": [
+    "train",
+    "dev"
+  ],
+  "held_out_test_copied": false,
+  "input_channels_original": 276,
+  "real_channels_retained": 258,
+  "hand_channels": 126,
+  "signer_ids": "unavailable",
+  "gloss_annotation_status": "unvalidated candidate labels",
+  "exact_video_duplicates_removed": [
+    {
+      "source_split": "train",
+      "source_index": 81,
+      "phrase_label": "do not worry",
+      "video": "videos/0103.npy",
+      "reason": "exact sampled-video duplicate of earlier retained train/dev item"
+    },
+    {
+      "source_split": "train",
+      "source_index": 247,
+      "phrase_label": "i dont agree",
+      "video": "videos/0339.npy",
+      "reason": "exact sampled-video duplicate of earlier retained train/dev item"
+    },
+    {
+      "source_split": "train",
+      "source_index": 414,
+      "phrase_label": "what have you planned for your career",
+      "video": "videos/0580.npy",
+      "reason": "exact sampled-video duplicate of earlier retained train/dev item"
+    },
+    {
+      "source_split": "dev",
+      "source_index": 3,
+      "phrase_label": "are you hiding something",
+      "video": "videos/0012.npy",
+      "reason": "exact sampled-video duplicate of earlier retained train/dev item"
+    }
+  ]
+}

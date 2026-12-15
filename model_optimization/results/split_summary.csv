@@ -1,0 +1,4 @@
+split,samples,signer_ids_available,signer_count,signer_independent_status,usage
+train,482,no,UNKNOWN,UNKNOWN,used for exploratory optimization
+dev,96,no,UNKNOWN,UNKNOWN,used for model selection; clip split
+test,98,no,UNKNOWN,UNKNOWN,not copied or evaluated; historical metrics already exist

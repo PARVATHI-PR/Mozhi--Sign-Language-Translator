@@ -1,0 +1,36 @@
+{
+  "experiment_id": "base_cnn_bigru_258_dedup",
+  "split": "dev",
+  "samples": 96,
+  "classes": 167,
+  "parameters": 2717864,
+  "development_ctc_loss": 4.316848409672578,
+  "greedy": {
+    "wer": 0.8294117647058824,
+    "cer": 0.810379241516966,
+    "sequence_accuracy": 0.0,
+    "gloss_accuracy_1_minus_wer": 0.1705882352941176,
+    "substitutions": 132,
+    "insertions": 1,
+    "deletions": 149,
+    "reference_glosses": 340,
+    "reference_characters": 1503,
+    "samples": 96
+  },
+  "prefix_beam_width_10": {
+    "wer": 0.8294117647058824,
+    "cer": 0.810379241516966,
+    "sequence_accuracy": 0.0,
+    "gloss_accuracy_1_minus_wer": 0.1705882352941176,
+    "substitutions": 132,
+    "insertions": 1,
+    "deletions": 149,
+    "reference_glosses": 340,
+    "reference_characters": 1503,
+    "samples": 96
+  },
+  "inference_ms_per_sample_mean": 22.776814572959363,
+  "inference_ms_per_sample_median": 26.969649945385754,
+  "signer_independent": false,
+  "reference_status": "unvalidated candidate glosses; exploratory only"
+}
