@@ -1,0 +1,19 @@
+{
+  "analysis_type": "raw_framewise_argmax_inference_only",
+  "checkpoint": "C:\\Users\\prash\\OneDrive\\Desktop\\Sign_Language_recognition\\Mozhi--Sign-Language-Translator\\existing_baseline_model\\checkpoints\\best.pt",
+  "manifest": "C:\\Users\\prash\\OneDrive\\Desktop\\Sign_Language_recognition\\Mozhi--Sign-Language-Translator\\kd_mslrt_experiment\\_run_data\\test.jsonl",
+  "samples": 98,
+  "frames": 4704,
+  "blank_id_0_frame_count": 4508,
+  "blank_id_0_frame_fraction": 0.9583333333333334,
+  "raw_frame_token_counts": {
+    "<blank>": 4508,
+    "I": 98,
+    "YOU": 98
+  },
+  "ctc_loss_used": false,
+  "ctc_decoding_used": false,
+  "weights_updated": false,
+  "wer_or_accuracy_computed": false,
+  "interpretation": "Frame-wise classes are shown without CTC blank removal or repeated-token collapse. These outputs are not trained accuracy or comparable WER."
+}
