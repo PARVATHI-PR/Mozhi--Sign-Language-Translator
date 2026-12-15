@@ -1,0 +1,17 @@
+{
+  "model": "siddiqui",
+  "checkpoint": "checkpoints\\siddiqui_vocab6.pt",
+  "samples": 12,
+  "classes_in_label_map": 6,
+  "classes_with_test_support": 6,
+  "classes_without_test_support": [],
+  "accuracy": 0.3333333333333333,
+  "top5_accuracy": 1.0,
+  "precision_macro_test_supported_classes": 0.3055555555555555,
+  "recall_macro_test_supported_classes": 0.3333333333333333,
+  "f1_macro_test_supported_classes": 0.31666666666666665,
+  "training_seconds": 8.038624799999525,
+  "inference_ms_per_sample_mean": 2.5271583332748073,
+  "wer": null,
+  "wer_reason": "Phrase-class output is not a token sequence."
+}

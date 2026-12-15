@@ -1,0 +1,20 @@
+{
+  "model": "siddiqui",
+  "checkpoint": "checkpoints\\siddiqui_fixed.pt",
+  "samples": 204,
+  "classes_in_label_map": 100,
+  "classes_with_test_support": 98,
+  "classes_without_test_support": [
+    "No need to worry dont worry",
+    "i dont agree"
+  ],
+  "accuracy": 0.024509803921568627,
+  "top5_accuracy": 0.11274509803921569,
+  "precision_macro_test_supported_classes": 0.014205682272909163,
+  "recall_macro_test_supported_classes": 0.025510204081632654,
+  "f1_macro_test_supported_classes": 0.01706050841389187,
+  "training_seconds": 119.09769080000115,
+  "inference_ms_per_sample_mean": 2.6006348038672336,
+  "wer": null,
+  "wer_reason": "Phrase-class output is not a token sequence."
+}

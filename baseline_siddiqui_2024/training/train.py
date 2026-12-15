@@ -29,7 +29,11 @@ def main():
         epochs=int(c['epochs']); opt=torch.optim.Adam(model.parameters(),lr=float(c['learning_rate']))
     lossfn=nn.CrossEntropyLoss(); dest=Path(a.output or f'checkpoints/{a.model}.pt'); dest.parent.mkdir(parents=True,exist_ok=True)
     if dest.exists(): raise FileExistsError(f'Refusing to overwrite {dest}; choose another output.')
-    best=float('inf'); hist=[]; start=time.perf_counter()
+    # Checkpoint selection: highest validation accuracy, ties broken by lower loss.
+    # (Selecting on validation loss alone picked epoch 1-3 models, because with
+    # ~1 validation clip per class the loss rises as soon as the model becomes
+    # confident, long before accuracy peaks.)
+    best=(-1.0,float('inf')); hist=[]; start=time.perf_counter()
     for epoch in range(1,epochs+1):
         model.train(); ls=[]; cor=tot=0
         for x,y in tr:
@@ -39,9 +43,9 @@ def main():
             for x,y in dv:
                 x,y=x.to(device),y.to(device); z=model(x); vl.append(lossfn(z,y).item()); vc+=(z.argmax(1)==y).sum().item(); vt+=len(y)
         rec={'epoch':epoch,'train_loss':float(np.mean(ls)),'train_accuracy':cor/tot,'validation_loss':float(np.mean(vl)),'validation_accuracy':vc/vt}; hist.append(rec); print(json.dumps(rec))
-        if rec['validation_loss']<best:
-            best=rec['validation_loss']; torch.save({'state_dict':model.state_dict(),'labels':labels,'model':a.model,'config':c},dest)
-    record={'training_seconds':time.perf_counter()-start,'seed':seed,'history':hist}
+        if rec['validation_accuracy']>best[0] or (rec['validation_accuracy']==best[0] and rec['validation_loss']<best[1]):
+            best=(rec['validation_accuracy'],rec['validation_loss']); torch.save({'state_dict':model.state_dict(),'labels':labels,'model':a.model,'config':c,'epoch':epoch},dest)
+    record={'training_seconds':time.perf_counter()-start,'seed':seed,'selection':'max validation_accuracy, tie -> min validation_loss','best_validation_accuracy':best[0],'history':hist}
     dest.with_suffix('.history.json').write_text(json.dumps(record,indent=2))
     plotdir=Path('plots'); plotdir.mkdir(parents=True,exist_ok=True)
     fig,axes=plt.subplots(1,2,figsize=(10,4)); epochs_x=[r['epoch'] for r in hist]

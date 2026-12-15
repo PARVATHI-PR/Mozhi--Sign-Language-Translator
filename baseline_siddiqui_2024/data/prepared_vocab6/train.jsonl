@@ -1,0 +1,29 @@
+{"id": "isl-cslrt-0037", "label": "comb your hair", "class_id": 5, "hand_features": "features/00037_hand.npy", "proposed_features": "features/00037_proposed.npy", "source_class_id": 8}
+{"id": "isl-cslrt-0038", "label": "comb your hair", "class_id": 5, "hand_features": "features/00038_hand.npy", "proposed_features": "features/00038_proposed.npy", "source_class_id": 8}
+{"id": "isl-cslrt-0039", "label": "comb your hair", "class_id": 5, "hand_features": "features/00039_hand.npy", "proposed_features": "features/00039_proposed.npy", "source_class_id": 8}
+{"id": "isl-cslrt-0041", "label": "comb your hair", "class_id": 5, "hand_features": "features/00041_hand.npy", "proposed_features": "features/00041_proposed.npy", "source_class_id": 8}
+{"id": "isl-cslrt-0047", "label": "could you please talk slower", "class_id": 3, "hand_features": "features/00047_hand.npy", "proposed_features": "features/00047_proposed.npy", "source_class_id": 10}
+{"id": "isl-cslrt-0049", "label": "could you please talk slower", "class_id": 3, "hand_features": "features/00049_hand.npy", "proposed_features": "features/00049_proposed.npy", "source_class_id": 10}
+{"id": "isl-cslrt-0051", "label": "could you please talk slower", "class_id": 3, "hand_features": "features/00051_hand.npy", "proposed_features": "features/00051_proposed.npy", "source_class_id": 10}
+{"id": "isl-cslrt-0061", "label": "do not be stubborn", "class_id": 2, "hand_features": "features/00061_hand.npy", "proposed_features": "features/00061_proposed.npy", "source_class_id": 13}
+{"id": "isl-cslrt-0063", "label": "do not be stubborn", "class_id": 2, "hand_features": "features/00063_hand.npy", "proposed_features": "features/00063_proposed.npy", "source_class_id": 13}
+{"id": "isl-cslrt-0300", "label": "let him take time", "class_id": 0, "hand_features": "features/00300_hand.npy", "proposed_features": "features/00300_proposed.npy", "source_class_id": 62}
+{"id": "isl-cslrt-0302", "label": "let him take time", "class_id": 0, "hand_features": "features/00302_hand.npy", "proposed_features": "features/00302_proposed.npy", "source_class_id": 62}
+{"id": "isl-cslrt-0303", "label": "let him take time", "class_id": 0, "hand_features": "features/00303_hand.npy", "proposed_features": "features/00303_proposed.npy", "source_class_id": 62}
+{"id": "isl-cslrt-0304", "label": "let him take time", "class_id": 0, "hand_features": "features/00304_hand.npy", "proposed_features": "features/00304_proposed.npy", "source_class_id": 62}
+{"id": "isl-cslrt-0305", "label": "my name is xxxxxxxx", "class_id": 1, "hand_features": "features/00305_hand.npy", "proposed_features": "features/00305_proposed.npy", "source_class_id": 63}
+{"id": "isl-cslrt-0306", "label": "my name is xxxxxxxx", "class_id": 1, "hand_features": "features/00306_hand.npy", "proposed_features": "features/00306_proposed.npy", "source_class_id": 63}
+{"id": "isl-cslrt-0307", "label": "my name is xxxxxxxx", "class_id": 1, "hand_features": "features/00307_hand.npy", "proposed_features": "features/00307_proposed.npy", "source_class_id": 63}
+{"id": "isl-cslrt-0308", "label": "my name is xxxxxxxx", "class_id": 1, "hand_features": "features/00308_hand.npy", "proposed_features": "features/00308_proposed.npy", "source_class_id": 63}
+{"id": "isl-cslrt-0481", "label": "you need a medicine, take this one", "class_id": 4, "hand_features": "features/00481_hand.npy", "proposed_features": "features/00481_proposed.npy", "source_class_id": 99}
+{"id": "isl-cslrt-0482", "label": "you need a medicine, take this one", "class_id": 4, "hand_features": "features/00482_hand.npy", "proposed_features": "features/00482_proposed.npy", "source_class_id": 99}
+{"id": "isl-cslrt-0483", "label": "you need a medicine, take this one", "class_id": 4, "hand_features": "features/00483_hand.npy", "proposed_features": "features/00483_proposed.npy", "source_class_id": 99}
+{"id": "isl-cslrt-0492", "label": "comb your hair", "class_id": 5, "hand_features": "features/00492_hand.npy", "proposed_features": "features/00492_proposed.npy", "source_class_id": 8}
+{"id": "isl-cslrt-0494", "label": "could you please talk slower", "class_id": 3, "hand_features": "features/00494_hand.npy", "proposed_features": "features/00494_proposed.npy", "source_class_id": 10}
+{"id": "isl-cslrt-0497", "label": "do not be stubborn", "class_id": 2, "hand_features": "features/00497_hand.npy", "proposed_features": "features/00497_proposed.npy", "source_class_id": 13}
+{"id": "isl-cslrt-0546", "label": "my name is xxxxxxxx", "class_id": 1, "hand_features": "features/00546_hand.npy", "proposed_features": "features/00546_proposed.npy", "source_class_id": 63}
+{"id": "isl-cslrt-0581", "label": "you need a medicine, take this one", "class_id": 4, "hand_features": "features/00581_hand.npy", "proposed_features": "features/00581_proposed.npy", "source_class_id": 99}
+{"id": "isl-cslrt-0591", "label": "could you please talk slower", "class_id": 3, "hand_features": "features/00591_hand.npy", "proposed_features": "features/00591_proposed.npy", "source_class_id": 10}
+{"id": "isl-cslrt-0594", "label": "do not be stubborn", "class_id": 2, "hand_features": "features/00594_hand.npy", "proposed_features": "features/00594_proposed.npy", "source_class_id": 13}
+{"id": "isl-cslrt-0642", "label": "let him take time", "class_id": 0, "hand_features": "features/00642_hand.npy", "proposed_features": "features/00642_proposed.npy", "source_class_id": 62}
+{"id": "isl-cslrt-0679", "label": "you need a medicine, take this one", "class_id": 4, "hand_features": "features/00679_hand.npy", "proposed_features": "features/00679_proposed.npy", "source_class_id": 99}

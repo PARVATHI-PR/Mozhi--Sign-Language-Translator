@@ -26,11 +26,44 @@ from translation.phrase_lookup import PhraseLookupTranslator
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 SAMPLE_FPS = 12.0
+V2_CHECKPOINT = PROJECT_ROOT / "artifacts" / "isl_v2.pt"
+
+
+def load_recognizer(choice: str):
+    """Return (model, labels, checkpoint_path, preprocess) for the selected recognizer.
+
+    preprocess maps the raw [48,258] window to the model input. The improved v2
+    ensemble uses the normalized feature transform; the legacy GRU uses raw values.
+    """
+    if choice in ("auto", "v2") and V2_CHECKPOINT.is_file():
+        import sys
+        sys.path.insert(0, str(PROJECT_ROOT / "baseline_siddiqui_2024"))
+        from models.proposed_v2 import load_ensemble
+        from preprocessing.landmark_norm import transform
+        checkpoint = torch.load(V2_CHECKPOINT, map_location="cpu", weights_only=False)
+        if checkpoint.get("raw_features") != FEATURES or checkpoint.get("seq_len") != SEQ_LEN:
+            raise ValueError(f"v2 checkpoint contract must be {SEQ_LEN} frames x {FEATURES} raw features.")
+        return load_ensemble(checkpoint), checkpoint["labels"], V2_CHECKPOINT, transform
+    if choice == "v2":
+        raise FileNotFoundError(f"{V2_CHECKPOINT} not found; train it with baseline_siddiqui_2024/training/train_v2.py")
+    model_dir = PROJECT_ROOT / "artifacts"
+    checkpoint_path = model_dir / "isl_gru.pt"
+    checkpoint = torch.load(checkpoint_path, map_location="cpu", weights_only=False)
+    labels = load_labels(model_dir)
+    if checkpoint.get("features") != FEATURES or checkpoint.get("seq_len") != SEQ_LEN:
+        raise ValueError(f"Checkpoint contract must be {SEQ_LEN} frames x {FEATURES} features.")
+    if checkpoint.get("classes") != labels:
+        raise ValueError("Checkpoint class order differs from artifacts/labels.json.")
+    model = SentenceGRU(len(labels))
+    model.load_state_dict(checkpoint["state_dict"])
+    return model.eval(), labels, checkpoint_path, (lambda window: window)
 
 
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--camera", type=int, default=0)
+    parser.add_argument("--model", choices=["auto", "v2", "gru"], default="auto",
+                        help="auto: improved v2 ensemble if artifacts/isl_v2.pt exists, else legacy GRU")
     parser.add_argument("--log-csv", type=Path, help="Opt in to prediction/timing CSV; no video is saved")
     parser.add_argument("--consent-to-log", action="store_true",
                         help="Confirm consent to store predicted labels/confidence/timing")
@@ -182,7 +215,8 @@ def main():
                         status.set(f"Collecting frames… {len(state['history'])}/{SEQ_LEN}")
                     else:
                         prep_start = time.perf_counter()
-                        batch = torch.from_numpy(np.asarray(state["history"], dtype=np.float32)[None, ...])
+                        window = preprocess(np.asarray(state["history"], dtype=np.float32))
+                        batch = torch.from_numpy(np.ascontiguousarray(window, dtype=np.float32)[None, ...])
                         preprocess_ms += (time.perf_counter() - prep_start) * 1000
                         inference_start = time.perf_counter()
                         with torch.inference_mode():
@@ -282,17 +316,7 @@ def main():
         root.destroy()
         return
     try:
-        model_dir = PROJECT_ROOT / "artifacts"
-        checkpoint_path = model_dir / "isl_gru.pt"
-        checkpoint = torch.load(checkpoint_path, map_location="cpu", weights_only=False)
-        labels = load_labels(model_dir)
-        if checkpoint.get("features") != FEATURES or checkpoint.get("seq_len") != SEQ_LEN:
-            raise ValueError(f"Checkpoint contract must be {SEQ_LEN} frames x {FEATURES} features.")
-        if checkpoint.get("classes") != labels:
-            raise ValueError("Checkpoint class order differs from artifacts/labels.json.")
-        model = SentenceGRU(len(labels))
-        model.load_state_dict(checkpoint["state_dict"])
-        model.eval()
+        model, labels, checkpoint_path, preprocess = load_recognizer(args.model)
         hand, pose = make_landmarkers(PROJECT_ROOT / "models")
         handles["hand"], handles["pose"] = hand, pose
         cap = cv2.VideoCapture(args.camera, cv2.CAP_DSHOW)

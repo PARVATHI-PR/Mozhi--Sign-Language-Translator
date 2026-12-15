@@ -1,0 +1,17 @@
+{
+  "model": "proposed",
+  "checkpoint": "checkpoints\\proposed_vocab6.pt",
+  "samples": 12,
+  "classes_in_label_map": 6,
+  "classes_with_test_support": 6,
+  "classes_without_test_support": [],
+  "accuracy": 0.25,
+  "top5_accuracy": 0.9166666666666666,
+  "precision_macro_test_supported_classes": 0.20833333333333334,
+  "recall_macro_test_supported_classes": 0.25,
+  "f1_macro_test_supported_classes": 0.2222222222222222,
+  "training_seconds": 7.199689500001114,
+  "inference_ms_per_sample_mean": 13.064725000731414,
+  "wer": null,
+  "wer_reason": "Phrase-class output is not a token sequence."
+}
