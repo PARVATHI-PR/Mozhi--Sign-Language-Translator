@@ -44,6 +44,33 @@ Optional CSV logging requires explicit consent and stores prediction/timing data
 
 The application writes a latency summary to `reports/phase9/last_run_latency.json` on exit. Treat it as a measured run artifact; no latency claim is made until you run it on the target computer with a working camera.
 
+## Collect more data (route to higher accuracy)
+
+The corpus has only ~4-5 training clips per phrase, which caps accuracy (see
+`baseline_siddiqui_2024/results/ACCURACY_RESULTS.md`). `record_dataset.py` records
+new clips from the webcam for a fixed vocabulary and stores the same 48x258-style
+MediaPipe landmarks the models use, tagged with a signer ID.
+
+```powershell
+.\.venv\Scripts\python.exe record_dataset.py --signer s01 --target 30
+```
+
+- Default vocabulary: the 6 phrases in `baseline_siddiqui_2024/data/prepared_vocab6/labels.json`. Use `--vocab my_phrases.txt` (one phrase per line) for another set.
+- Keys: **SPACE** record (3 s countdown; SPACE again stops early, 8 s auto-stop), **N/P** next/previous phrase, **U** undo last clip, **Q** quit. Clips where hands are visible in under 30% of frames are discarded automatically.
+- Output: `data/recordings/manifest.jsonl` plus landmark arrays. Video is saved only with `--save-video`. `data/recordings/` is git-ignored: recordings are personal data, so get each signer's consent and don't commit them.
+- Record **several signers** (use a different `--signer` ID for each person, at least 3, ideally 5+) and vary lighting, clothing and distance from the camera.
+
+Train and evaluate on held-out signers (run from `baseline_siddiqui_2024`):
+
+```powershell
+python preprocessing\prepare_features.py --manifest ..\data\recordings\manifest.jsonl --output data\prepared_recorded --allow-verified-split
+python training\train_v2.py --data data\prepared_recorded --cv 4 --seeds 1 --mirror-p 0 --mixup 0
+python training\train_v2.py --data data\prepared_recorded --seeds 5 --mirror-p 0 --mixup 0 --output checkpoints\proposed_v2_recorded.pt
+python evaluation\evaluate.py --data data\prepared_recorded --checkpoint checkpoints\proposed_v2_recorded.pt --model proposed_v2 --output results\recorded\proposed_v2_metrics.json
+```
+
+Because every manifest row has a `signer_id`, `prepare_features.py` makes a **signer-disjoint** 70/30 split: test signers never appear in training. To use the result in the webcam app, copy the checkpoint to `artifacts\isl_v2.pt`.
+
 ## Limits
 
 The corpus has only a few clips per phrase and seven signers. The built-in validation split holds out clips, not signers, so its accuracy can overstate real-world performance. The 48-frame classifier emits whole phrase labels at a time. It is a local research/demo prototype, not a dependable interpreter. For continuous word-level translation, train a temporal gloss recognizer with aligned annotations and validate on signers excluded from training.
