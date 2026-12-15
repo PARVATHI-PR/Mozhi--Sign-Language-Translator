@@ -1,0 +1,20 @@
+{
+  "model": "proposed",
+  "checkpoint": "checkpoints\\proposed_fixed.pt",
+  "samples": 204,
+  "classes_in_label_map": 100,
+  "classes_with_test_support": 98,
+  "classes_without_test_support": [
+    "No need to worry dont worry",
+    "i dont agree"
+  ],
+  "accuracy": 0.04411764705882353,
+  "top5_accuracy": 0.1715686274509804,
+  "precision_macro_test_supported_classes": 0.039285714285714285,
+  "recall_macro_test_supported_classes": 0.04251700680272108,
+  "f1_macro_test_supported_classes": 0.0347667638483965,
+  "training_seconds": 119.63035669999954,
+  "inference_ms_per_sample_mean": 14.750926470661202,
+  "wer": null,
+  "wer_reason": "Phrase-class output is not a token sequence."
+}
