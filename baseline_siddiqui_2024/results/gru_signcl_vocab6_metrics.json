@@ -1,0 +1,17 @@
+{
+  "model": "proposed_v2",
+  "checkpoint": "checkpoints\\gru_signcl_vocab6.pt",
+  "samples": 12,
+  "classes_in_label_map": 6,
+  "classes_with_test_support": 6,
+  "classes_without_test_support": [],
+  "accuracy": 0.4166666666666667,
+  "top5_accuracy": 1.0,
+  "precision_macro_test_supported_classes": 0.20555555555555557,
+  "recall_macro_test_supported_classes": 0.4166666666666667,
+  "f1_macro_test_supported_classes": 0.273015873015873,
+  "training_seconds": 331.7012121999869,
+  "inference_ms_per_sample_mean": 102.63027500210835,
+  "wer": null,
+  "wer_reason": "Phrase-class output is not a token sequence."
+}
