@@ -32,6 +32,8 @@ Training on the provided dataset has completed. It extracted 687 videos across 1
 .\.venv\Scripts\python.exe live_translate.py
 ```
 
+The app uses the 100-phrase MSKA ensemble in `artifacts/isl_v2.pt` (47.5% on 204 test clips, see `baseline_siddiqui_2024/results/ACCURACY_RESULTS.md`). Sign one phrase, then lower your hands: one second without visible hands ends the phrase and shows the answer. Expect wrong answers often, and more so for signers who are not in the training data. `--model gru` runs the previous model instead.
+
 The demo opens a small control panel and a separate live camera preview. Use **Start recognition**, **Stop recognition**, **Clear / Reset**, and **Exit** in the control panel; press **Q** in the preview to exit as well. Webcam permissions must be enabled in Windows.
 
 Until confidence has been calibrated on a signer-disjoint development set, predictions are shown as uncalibrated candidates and English output is withheld. The application preserves the 48-frame, 258-feature model contract and does not claim that its live rolling window is equivalent to offline whole-clip resampling. Unsupported signing cannot currently be reliably distinguished from one of the known phrase classes.

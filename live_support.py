@@ -40,6 +40,45 @@ def landmark_status(features) -> tuple[bool, bool]:
     return bool(np.any(frame[:126] != 0)), bool(np.any(frame[126:] != 0))
 
 
+class PhraseSegmenter:
+    """Collect one signed phrase: from the first hand frame until hands are gone.
+
+    The v2 model was trained on whole phrase clips resampled to a fixed length, in
+    which hands are often missed for a few frames. Short gaps are therefore kept, and
+    a phrase ends only after quiet_seconds without hands or at max_seconds.
+    """
+    def __init__(self, quiet_seconds: float = 1.0, max_seconds: float = 10.0, min_hand_frames: int = 8):
+        self.quiet_seconds, self.max_seconds = quiet_seconds, max_seconds
+        self.min_hand_frames = min_hand_frames
+        self.clear()
+
+    def clear(self) -> None:
+        self.frames: list = []
+        self.hand_frames = 0
+        self.last_hand_index = -1
+        self.started = self.last_hand = 0.0
+
+    def add(self, features, now: float):
+        """Add one frame; return the finished phrase as [T,258], or None."""
+        has_hand, _ = landmark_status(features)
+        if has_hand:
+            if not self.frames:
+                self.started = now
+            self.hand_frames += 1
+            self.last_hand = now
+            self.last_hand_index = len(self.frames)
+        if self.frames or has_hand:
+            self.frames.append(features)
+        if not self.frames or (now - self.last_hand < self.quiet_seconds and
+                               now - self.started < self.max_seconds):
+            return None
+        import numpy as np
+        phrase = self.frames[:self.last_hand_index + 1]
+        enough = self.hand_frames >= self.min_hand_frames
+        self.clear()
+        return np.asarray(phrase, dtype=np.float32) if enough else None
+
+
 class PredictionStabilizer:
     """Existing six-window consensus rule; consensus is not confidence calibration."""
     def __init__(self, window: int = 6, votes: int = 4):

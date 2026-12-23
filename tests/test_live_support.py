@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-from live_support import (LatencyProfiler, PredictionStabilizer, UniquePhraseEmitter,
+from live_support import (LatencyProfiler, PhraseSegmenter, PredictionStabilizer, UniquePhraseEmitter,
                           landmark_status, load_calibrated_threshold)
 from translation.phrase_lookup import PhraseLookupTranslator
 
@@ -30,6 +30,24 @@ class LiveSupportTests(unittest.TestCase):
         self.assertAlmostEqual(confidence, 0.5)
         stabilizer.clear()
         self.assertEqual(len(stabilizer.items), 0)
+
+    @staticmethod
+    def _feed(segmenter, pattern, start=0.0, fps=12.0):
+        """pattern: string of h (hand visible) and . (no hand); returns finished phrases."""
+        hand, none = np.full(258, 0.5, np.float32), np.zeros(258, np.float32)
+        none[126:] = 0.5
+        out = [segmenter.add(hand if c == "h" else none, start + i / fps) for i, c in enumerate(pattern)]
+        return [x for x in out if x is not None]
+
+    def test_segmenter_keeps_short_gaps_and_trims_the_quiet_end(self):
+        phrases = self._feed(PhraseSegmenter(), "....." + "h" * 10 + "." * 6 + "h" * 10 + "." * 20)
+        self.assertEqual([p.shape for p in phrases], [(26, 258)])
+
+    def test_segmenter_separates_phrases_ignores_blips_and_caps_length(self):
+        two = self._feed(PhraseSegmenter(), "h" * 20 + "." * 14 + "h" * 15 + "." * 14)
+        self.assertEqual([len(p) for p in two], [20, 15])
+        self.assertEqual(self._feed(PhraseSegmenter(), "hhh" + "." * 14), [])
+        self.assertEqual(len(self._feed(PhraseSegmenter(max_seconds=5), "h" * 65)), 1)
 
     def test_uncalibrated_config_never_returns_threshold(self):
         with tempfile.TemporaryDirectory() as folder:

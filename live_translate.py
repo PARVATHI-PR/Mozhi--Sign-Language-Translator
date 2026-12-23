@@ -1,6 +1,8 @@
 """Webcam demo for the existing closed-vocabulary ISL phrase classifier.
 
-Keeps the established MediaPipe -> 48x258 feature -> SentenceGRU pipeline.
+Uses MediaPipe -> 48x258 landmark features -> the improved ensemble in
+artifacts/isl_v2.pt (one prediction per signed phrase), or the legacy
+SentenceGRU on a rolling window with --model gru.
 Without a matching signer-disjoint calibration, predictions remain candidates
 and translation is withheld.
 """
@@ -18,8 +20,8 @@ import cv2
 import numpy as np
 import torch
 
-from isl_model import SEQ_LEN, FEATURES, frame_features, load_labels, make_landmarkers
-from live_support import (LatencyProfiler, PredictionStabilizer, UniquePhraseEmitter,
+from isl_model import SEQ_LEN, FEATURES, frame_features, load_labels, make_landmarkers, resample
+from live_support import (LatencyProfiler, PhraseSegmenter, PredictionStabilizer, UniquePhraseEmitter,
                           landmark_status, load_calibrated_threshold)
 from train_model import SentenceGRU
 from translation.phrase_lookup import PhraseLookupTranslator
@@ -100,13 +102,14 @@ def main():
     log_file = None
     state = {
         "history": [], "stabilizer": PredictionStabilizer(6, 4),
-        "emitted": UniquePhraseEmitter(), "output": [], "last_sample": 0.0, "last_profile": 0.0,
+        "segmenter": PhraseSegmenter(), "emitted": UniquePhraseEmitter(), "output": [], "last_sample": 0.0, "last_profile": 0.0,
         "profiler": LatencyProfiler(), "camera_failures": 0,
     }
 
     def toggle():
         running["value"] = not running["value"]
         state["history"].clear()
+        state["segmenter"].clear()
         state["stabilizer"].clear()
         toggle_button.configure(text="Stop recognition" if running["value"] else "Start recognition")
         recognized.set("Recognized phrase: —")
@@ -115,6 +118,7 @@ def main():
 
     def clear_session():
         state["history"].clear()
+        state["segmenter"].clear()
         state["stabilizer"].clear()
         state["emitted"].clear()
         state["output"].clear()
@@ -198,7 +202,14 @@ def main():
                 landmark_ms = (time.perf_counter() - landmark_start) * 1000
                 state["last_sample"] = now
                 has_hand, has_pose = landmark_status(features)
-                if not has_hand:
+                phrase = None
+                if per_phrase:
+                    segmenter = state["segmenter"]
+                    phrase = segmenter.add(features, now)
+                    if phrase is None:
+                        status.set(f"Signing: {len(segmenter.frames)} frames. Lower your hands to finish the phrase."
+                                   if segmenter.frames else "Ready. Sign one phrase, then lower your hands.")
+                elif not has_hand:
                     state["history"].clear()
                     state["stabilizer"].clear()
                     status.set("No hand detected; waiting for signing…" if has_pose else
@@ -214,71 +225,76 @@ def main():
                     if len(state["history"]) < SEQ_LEN:
                         status.set(f"Collecting frames… {len(state['history'])}/{SEQ_LEN}")
                     else:
-                        prep_start = time.perf_counter()
-                        window = preprocess(np.asarray(state["history"], dtype=np.float32))
-                        batch = torch.from_numpy(np.ascontiguousarray(window, dtype=np.float32)[None, ...])
-                        preprocess_ms += (time.perf_counter() - prep_start) * 1000
-                        inference_start = time.perf_counter()
-                        with torch.inference_mode():
-                            probs = torch.softmax(model(batch), dim=1)[0]
-                        confidence, index = probs.max(0)
-                        confidence = float(confidence)
-                        label = labels[int(index)]
-                        inference_ms = (time.perf_counter() - inference_start) * 1000
+                        phrase = np.asarray(state["history"], dtype=np.float32)
+                if phrase is not None:
+                    prep_start = time.perf_counter()
+                    window = preprocess(resample(phrase))
+                    batch = torch.from_numpy(np.ascontiguousarray(window, dtype=np.float32)[None, ...])
+                    preprocess_ms += (time.perf_counter() - prep_start) * 1000
+                    inference_start = time.perf_counter()
+                    with torch.inference_mode():
+                        probs = torch.softmax(model(batch), dim=1)[0]
+                    confidence, index = probs.max(0)
+                    confidence = float(confidence)
+                    label = labels[int(index)]
+                    inference_ms = (time.perf_counter() - inference_start) * 1000
+                    if per_phrase:  # a whole phrase was classified; there is nothing to vote on
+                        stable_label, stable_confidence, votes = label, confidence, 1
+                    else:
                         stable_label, stable_confidence, votes = state["stabilizer"].add(label, confidence)
-                        translation_start = time.perf_counter()
-                        translation_status = "not_attempted"
-                        if stable_label is None:
-                            recognized.set(f"Recognizing candidate: {label} (raw softmax {confidence:.1%}, uncalibrated)")
-                            english.set("English output: withheld until a stable, calibrated result")
-                            status.set(f"Recognizing… stable votes {votes}/4. OOV detection is not validated.")
+                    translation_start = time.perf_counter()
+                    translation_status = "not_attempted"
+                    if stable_label is None:
+                        recognized.set(f"Recognizing candidate: {label} (raw softmax {confidence:.1%}, uncalibrated)")
+                        english.set("English output: withheld until a stable, calibrated result")
+                        status.set(f"Recognizing… stable votes {votes}/4. OOV detection is not validated.")
+                    else:
+                        recognized.set(f"Phrase candidate: {stable_label} "
+                                       f"(raw softmax {stable_confidence:.1%}; uncalibrated)")
+                        if calibrated_threshold is None:
+                            english.set("English output: unavailable; confidence threshold is not calibrated")
+                            status.set("Stable candidate only. No translation emitted; OOV handling is unverified.")
+                            translation_status = "calibration_unavailable"
+                        elif stable_confidence < calibrated_threshold:
+                            english.set("English output: Low confidence — please try again.")
+                            status.set("Low confidence — please try again.")
+                            translation_status = "low_confidence"
                         else:
-                            recognized.set(f"Phrase candidate: {stable_label} "
-                                           f"(raw softmax {stable_confidence:.1%}; uncalibrated)")
-                            if calibrated_threshold is None:
-                                english.set("English output: unavailable; confidence threshold is not calibrated")
-                                status.set("Stable candidate only. No translation emitted; OOV handling is unverified.")
-                                translation_status = "calibration_unavailable"
-                            elif stable_confidence < calibrated_threshold:
-                                english.set("English output: Low confidence — please try again.")
-                                status.set("Low confidence — please try again.")
-                                translation_status = "low_confidence"
-                            else:
-                                result = translator.translate(stable_label, stable_confidence)
-                                english.set("English output (experimental phrase lookup): " +
-                                            (result.english_text or "Translation unavailable."))
-                                translation_status = result.status
-                                status.set({
-                                    "translated": "Phrase accepted by calibrated gate; lookup remains experimental.",
-                                    "uncertain": "Low confidence — please try again.",
-                                    "unsupported": "Outside supported vocabulary — translation unavailable.",
-                                }[result.status])
-                                if result.status == "translated" and state["emitted"].claim(stable_label):
-                                    state["output"].append(result.english_text)
-                                    transcript.set("Session output: " + " | ".join(state["output"])[-500:])
-                        translation_ms = (time.perf_counter() - translation_start) * 1000
-                        total_ms = (time.perf_counter() - tick_start) * 1000
-                        state["profiler"].add(
-                            capture_ms=capture_ms, landmark_ms=landmark_ms,
-                            preprocess_ms=preprocess_ms, inference_ms=inference_ms,
-                            translation_ms=translation_ms, end_to_end_ms=total_ms)
-                        if handles["log"]:
-                            writer = csv.DictWriter(handles["log"], fieldnames=log_fields)
-                            writer.writerow({
-                                "timestamp_utc": datetime.now(timezone.utc).isoformat(),
-                                "predicted_label": label,
-                                "raw_softmax_confidence": f"{confidence:.6f}",
-                                "stability_votes": votes,
-                                "recognition_status": translation_status,
-                                "translation_status": translation_status,
-                                "capture_ms": f"{capture_ms:.3f}",
-                                "landmark_ms": f"{landmark_ms:.3f}",
-                                "preprocess_ms": f"{preprocess_ms:.3f}",
-                                "inference_ms": f"{inference_ms:.3f}",
-                                "translation_ms": f"{translation_ms:.3f}",
-                                "end_to_end_ms": f"{total_ms:.3f}",
-                            })
-                            handles["log"].flush()
+                            result = translator.translate(stable_label, stable_confidence)
+                            english.set("English output (experimental phrase lookup): " +
+                                        (result.english_text or "Translation unavailable."))
+                            translation_status = result.status
+                            status.set({
+                                "translated": "Phrase accepted by calibrated gate; lookup remains experimental.",
+                                "uncertain": "Low confidence — please try again.",
+                                "unsupported": "Outside supported vocabulary — translation unavailable.",
+                            }[result.status])
+                            if result.status == "translated" and state["emitted"].claim(stable_label):
+                                state["output"].append(result.english_text)
+                                transcript.set("Session output: " + " | ".join(state["output"])[-500:])
+                    translation_ms = (time.perf_counter() - translation_start) * 1000
+                    total_ms = (time.perf_counter() - tick_start) * 1000
+                    state["profiler"].add(
+                        capture_ms=capture_ms, landmark_ms=landmark_ms,
+                        preprocess_ms=preprocess_ms, inference_ms=inference_ms,
+                        translation_ms=translation_ms, end_to_end_ms=total_ms)
+                    if handles["log"]:
+                        writer = csv.DictWriter(handles["log"], fieldnames=log_fields)
+                        writer.writerow({
+                            "timestamp_utc": datetime.now(timezone.utc).isoformat(),
+                            "predicted_label": label,
+                            "raw_softmax_confidence": f"{confidence:.6f}",
+                            "stability_votes": votes,
+                            "recognition_status": translation_status,
+                            "translation_status": translation_status,
+                            "capture_ms": f"{capture_ms:.3f}",
+                            "landmark_ms": f"{landmark_ms:.3f}",
+                            "preprocess_ms": f"{preprocess_ms:.3f}",
+                            "inference_ms": f"{inference_ms:.3f}",
+                            "translation_ms": f"{translation_ms:.3f}",
+                            "end_to_end_ms": f"{total_ms:.3f}",
+                        })
+                        handles["log"].flush()
             if time.monotonic() - state["last_profile"] >= 1.0:
                 summary = state["profiler"].summary()
                 end = summary["end_to_end_ms"]
@@ -317,6 +333,7 @@ def main():
         return
     try:
         model, labels, checkpoint_path, preprocess = load_recognizer(args.model)
+        per_phrase = checkpoint_path == V2_CHECKPOINT
         hand, pose = make_landmarkers(PROJECT_ROOT / "models")
         handles["hand"], handles["pose"] = hand, pose
         cap = cv2.VideoCapture(args.camera, cv2.CAP_DSHOW)
@@ -334,7 +351,7 @@ def main():
             PROJECT_ROOT / "reports/phase9/confidence_calibration.json", checkpoint_path)
         translator = PhraseLookupTranslator(min_confidence=0.0)
         if calibrated_threshold is None:
-            status.set("Camera ready. 101-class phrase candidates only: confidence is not calibrated. "
+            status.set(f"Camera ready. {len(labels)}-class phrase candidates only: confidence is not calibrated. "
                        "Unsupported signing cannot currently be identified reliably; translation is withheld.")
         if args.log_csv:
             log_path = args.log_csv if args.log_csv.is_absolute() else PROJECT_ROOT / args.log_csv
